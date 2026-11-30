@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SLA OS — Snow Leopard Audio | Portfolio</title>
 
-  <!-- Google Fonts: Space Grotesk (UI/Headings), JetBrains Mono (Telemetry/Timecode), Roboto Slab (SLA Wordmark) -->
+  <!-- Google Fonts: Space Grotesk (UI & Titres) + JetBrains Mono (Télémétrie & Timecode) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Roboto+Slab:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -20,7 +20,6 @@
             display: ['"Space Grotesk"', 'sans-serif'],
             sans: ['"Space Grotesk"', 'sans-serif'],
             mono: ['"JetBrains Mono"', 'monospace'],
-            slab: ['"Roboto Slab"', 'serif'],
           },
           colors: {
             obsidian: '#09080F',
@@ -57,14 +56,14 @@
       height: 100%;
       overflow-x: hidden;
       background-color: var(--bg-obsidian);
-      background-image: radial-gradient(circle at 50% 42%, rgba(20, 14, 36, 0.96) 0%, rgba(9, 8, 15, 1) 74%);
+      background-image: radial-gradient(circle at 50% 44%, rgba(20, 14, 36, 0.96) 0%, rgba(9, 8, 15, 1) 75%);
       color: #F4F3F8;
       font-family: 'Space Grotesk', sans-serif;
       user-select: none;
     }
 
     /* =========================================================================
-       5% SPIDER-VERSE ENERGY (Toggled via body.fx-enabled)
+       CHROMA FX & HALFTONE TEXTURE (Activé/Désactivé via le bouton CHROMA FX)
        ========================================================================= */
     .halftone-hover {
       position: relative;
@@ -74,7 +73,7 @@
       position: absolute;
       inset: 0;
       border-radius: inherit;
-      background-image: radial-gradient(rgba(255, 46, 136, 0.18) 1px, transparent 1px);
+      background-image: radial-gradient(rgba(255, 46, 136, 0.16) 1px, transparent 1px);
       background-size: 9px 9px;
       opacity: 0;
       transition: opacity 0.25s ease;
@@ -84,17 +83,17 @@
       opacity: 1;
     }
 
-    /* Centerpiece Logo Chromatic Drop-Shadow */
+    /* Filigrane central avec légère séparation chromatique au mode CHROMA FX */
     .logo-chromatic {
       transition: filter 0.3s ease, opacity 0.3s ease;
     }
     body.fx-enabled .logo-chromatic {
-      filter: drop-shadow(-2px 0 0 rgba(255, 46, 136, 0.45)) drop-shadow(2px 0 0 rgba(92, 225, 230, 0.45));
+      filter: drop-shadow(-2px 0 0 rgba(255, 46, 136, 0.42)) drop-shadow(2px 0 0 rgba(92, 225, 230, 0.42));
     }
 
-    /* 10% Neo-Brutalist OS UI: Hard Offset Magenta Shadows (Les 25h qui courent) */
+    /* Fenêtres flottantes néo-brutalistes à ombre franche magenta */
     .sla-window-shadow {
-      box-shadow: 6px 6px 0px 0px rgba(255, 46, 136, 0.94), 0 28px 70px rgba(0, 0, 0, 0.85);
+      box-shadow: 6px 6px 0px 0px rgba(255, 46, 136, 0.94), 0 28px 70px rgba(0, 0, 0, 0.86);
     }
 
     .sla-plaque-shadow {
@@ -117,7 +116,7 @@
       box-shadow: 1px 1px 0px 0px var(--accent-magenta);
     }
 
-    /* Chromatic RGB Split on Hover */
+    /* Décalage RGB subtil au survol */
     .rgb-hover {
       transition: text-shadow 0.2s ease, transform 0.2s ease;
     }
@@ -125,7 +124,7 @@
       text-shadow: -1.5px 0 var(--accent-magenta), 1.5px 0 var(--accent-cyan);
     }
 
-    /* Desktop Icon Tile */
+    /* Icônes du bureau */
     .icon-tile {
       transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease, border-color 0.2s ease;
     }
@@ -141,7 +140,7 @@
       text-shadow: -1px 0 var(--accent-magenta), 1px 0 var(--accent-cyan);
     }
 
-    /* Window Open Animation */
+    /* Animation d'ouverture de fenêtre */
     @keyframes windowIn {
       from {
         opacity: 0;
@@ -156,20 +155,20 @@
       animation: windowIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
     }
 
-    /* Pulsing Availability Dot */
+    /* Point d'état pulsant */
     @keyframes pulseDot {
       0%, 100% {
-        box-shadow: 0 0 0 0 rgba(255, 46, 136, 0.75);
+        box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.75);
       }
       50% {
-        box-shadow: 0 0 0 6px rgba(255, 46, 136, 0);
+        box-shadow: 0 0 0 6px rgba(52, 211, 153, 0);
       }
     }
     .status-pulse {
-      animation: pulseDot 2s infinite;
+      animation: pulseDot 2.2s infinite;
     }
 
-    /* Custom Scrollbar inside Floating Windows */
+    /* Barre de défilement personnalisée dans les fenêtres */
     .sla-scroll::-webkit-scrollbar {
       width: 6px;
     }
@@ -184,7 +183,7 @@
       background: rgba(255, 46, 136, 0.75);
     }
 
-    /* Mobile Modal Sheet Layout (< 768px) */
+    /* Affichage modal centré sur mobile (< 768px) */
     @media (max-width: 767px) {
       .sla-window {
         position: fixed !important;
@@ -192,28 +191,32 @@
         left: 50% !important;
         transform: translate(-50%, -50%) !important;
         width: calc(100vw - 24px) !important;
-        max-height: calc(100dvh - 125px) !important;
+        max-height: calc(100dvh - 130px) !important;
       }
     }
   </style>
 </head>
-<body class="fx-enabled relative min-h-screen w-full overflow-hidden flex flex-col">
+<body class="fx-enabled relative min-h-screen w-full overflow-x-hidden md:overflow-hidden flex flex-col">
 
   <!-- =====================================================================
-       CENTERPIECE SNOW LEOPARD AUDIO LOGO (85% Apple Store Pro Museum Space)
-       Exact Polygonal Vector SVG + Matching Slab Typography (No Subtitle!)
+       LOGO VECTORIEL CENTRAL SNOW LEOPARD AUDIO (Esthétique Musée / Apple Pro)
+       Opacité ~0.12, blanc cassé #FAF6F0, sans aucun sous-titre en dessous
        ===================================================================== -->
   <div id="centerpieceLogo" class="pointer-events-none fixed inset-0 flex items-center justify-center z-0 px-6 select-none">
-    <!-- Rendered dynamically from PORTFOLIO_DATA (exact inline vector SVG by default) -->
+    <div class="logo-chromatic flex items-center justify-center opacity-[0.12] text-plaque w-[220px] sm:w-[300px] md:w-[340px]">
+      <svg class="w-full h-auto" viewBox="0 0 788 848" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path fill-rule="evenodd" fill="currentColor" d="M 0.0,96.8 L 3.6,71.0 L 9.7,47.0 L 24.8,9.0 L 29.0,3.8 L 36.0,0.6 L 44.0,0.8 L 62.0,6.6 L 103.0,23.6 L 219.0,97.5 L 297.0,63.9 L 344.0,62.5 L 488.0,63.7 L 503.0,68.8 L 568.0,97.4 L 662.0,36.5 L 697.0,17.6 L 743.0,0.7 L 754.0,1.5 L 761.5,9.0 L 769.1,24.0 L 781.4,63.0 L 786.4,89.0 L 786.4,110.0 L 783.3,132.0 L 777.1,152.0 L 747.7,214.0 L 733.6,259.0 L 749.4,390.0 L 749.3,406.0 L 737.3,515.0 L 723.0,531.8 L 653.6,599.0 L 615.3,639.0 L 605.7,678.0 L 588.0,698.0 L 531.8,752.0 L 483.0,823.1 L 470.0,828.2 L 407.0,844.4 L 393.0,846.1 L 316.0,827.3 L 303.0,821.3 L 254.5,752.0 L 241.6,741.0 L 183.8,682.0 L 180.8,676.0 L 171.4,639.0 L 125.3,591.0 L 50.5,518.0 L 37.7,401.0 L 54.3,263.0 L 37.4,210.0 L 9.7,152.0 L 0.0,108.9 Z M 720.1,237.0 L 731.6,205.0 L 757.5,152.0 L 766.5,122.0 L 767.4,92.0 L 765.3,77.0 L 754.3,37.0 L 747.0,22.8 L 684.8,94.0 L 638.3,155.0 L 720.1,237.0 Z M 70.6,234.0 L 148.4,155.0 L 101.4,94.0 L 42.0,23.6 L 33.6,36.0 L 21.6,74.0 L 18.6,95.0 L 19.7,118.0 L 25.6,141.0 L 34.6,165.0 L 55.4,203.0 L 66.0,232.6 L 70.6,234.0 Z M 163.7,140.0 L 192.0,116.3 L 200.1,107.0 L 116.0,51.7 L 67.0,25.6 L 158.0,136.4 L 162.0,140.5 L 163.7,140.0 Z M 626.1,141.0 L 675.6,78.0 L 720.0,25.9 L 683.0,44.6 L 587.7,108.0 L 598.0,119.2 L 626.1,141.0 Z M 384.7,262.0 L 384.8,83.0 L 305.0,82.7 L 235.0,111.1 L 235.0,112.9 L 258.0,137.3 L 383.0,262.1 L 384.7,262.0 Z M 404.3,262.0 L 548.0,116.5 L 552.8,110.0 L 482.0,82.9 L 403.0,82.6 L 402.8,261.0 L 404.3,262.0 Z M 251.0,275.0 L 294.5,200.0 L 217.0,121.5 L 182.0,148.6 L 86.0,245.2 L 79.4,254.0 L 197.0,268.7 L 229.0,274.4 L 251.0,275.0 Z M 546.0,275.0 L 709.3,254.0 L 699.1,242.0 L 601.0,144.6 L 583.7,130.0 L 569.0,121.2 L 491.9,201.0 L 534.7,273.0 L 537.0,275.4 L 546.0,275.0 Z M 306.6,360.0 L 377.6,286.0 L 362.5,268.0 L 309.0,214.4 L 304.7,219.0 L 265.7,288.0 L 277.4,304.0 L 292.2,329.0 L 300.6,352.0 L 303.6,358.0 L 306.6,360.0 Z M 482.3,360.0 L 487.5,350.0 L 494.6,328.0 L 522.4,287.0 L 485.4,226.0 L 475.0,215.3 L 407.7,284.0 L 464.4,344.0 L 480.4,360.0 L 482.3,360.0 Z M 85.8,403.0 L 131.4,319.0 L 140.4,285.0 L 140.0,279.6 L 83.0,273.6 L 73.0,272.8 L 71.5,274.0 L 56.5,386.0 L 84.0,403.4 L 85.8,403.0 Z M 704.9,402.0 L 729.0,388.2 L 730.4,386.0 L 716.4,273.0 L 647.0,280.4 L 651.6,304.0 L 661.9,333.0 L 702.6,402.0 L 704.9,402.0 Z M 284.2,389.0 L 281.4,367.0 L 277.0,353.6 L 260.0,361.4 L 246.0,364.0 L 230.0,361.2 L 210.0,353.5 L 195.8,339.0 L 187.6,323.0 L 186.8,315.0 L 191.2,288.0 L 170.0,284.6 L 160.1,285.0 L 153.6,311.0 L 153.9,319.0 L 170.7,344.0 L 187.7,359.0 L 203.0,369.4 L 218.0,376.4 L 274.0,388.3 L 284.2,389.0 Z M 505.6,390.0 L 555.0,380.4 L 576.0,374.5 L 587.0,369.5 L 607.0,354.3 L 623.5,335.0 L 633.4,318.0 L 633.3,308.0 L 626.0,284.5 L 596.4,288.0 L 600.4,308.0 L 599.3,323.0 L 592.0,338.9 L 577.0,354.4 L 558.0,361.4 L 542.0,363.8 L 524.0,360.3 L 510.0,353.0 L 503.6,381.0 L 503.3,389.0 L 505.6,390.0 Z M 249.6,345.0 L 263.0,339.3 L 271.5,332.0 L 263.0,314.4 L 247.0,296.0 L 235.0,292.6 L 211.0,290.4 L 206.2,312.0 L 207.7,321.0 L 212.6,330.0 L 217.5,336.0 L 222.0,338.2 L 242.0,345.3 L 249.6,345.0 Z M 546.9,345.0 L 566.0,340.3 L 575.0,331.6 L 580.1,324.0 L 581.4,320.0 L 580.4,309.0 L 575.0,290.5 L 552.0,292.7 L 541.0,295.6 L 528.0,309.1 L 521.9,318.0 L 516.0,332.4 L 525.0,339.4 L 535.0,344.4 L 546.9,345.0 Z M 307.5,535.0 L 333.0,522.6 L 379.0,520.5 L 455.0,521.5 L 481.0,534.4 L 482.7,534.0 L 482.2,387.0 L 479.0,382.0 L 459.5,364.0 L 394.0,296.6 L 304.8,386.0 L 305.5,534.0 L 307.5,535.0 Z M 586.4,517.0 L 689.0,416.0 L 672.2,383.0 L 645.0,339.6 L 616.0,370.4 L 598.0,384.3 L 568.0,396.3 L 516.1,406.0 L 526.6,425.0 L 546.2,453.0 L 583.8,515.0 L 586.4,517.0 Z M 201.5,517.0 L 272.0,407.0 L 216.0,395.4 L 198.0,388.4 L 173.0,370.4 L 145.0,341.6 L 142.0,340.5 L 108.7,398.0 L 99.8,417.0 L 201.5,517.0 Z M 175.9,618.0 L 181.8,581.0 L 191.3,546.0 L 192.4,537.0 L 191.4,532.0 L 81.0,423.6 L 58.0,408.6 L 67.6,502.0 L 70.5,513.0 L 175.9,618.0 Z M 613.3,617.0 L 660.6,567.0 L 717.4,511.0 L 720.4,501.0 L 730.0,408.8 L 720.0,412.6 L 706.3,423.0 L 623.0,505.1 L 596.7,534.0 L 595.6,539.0 L 606.2,579.0 L 611.7,617.0 L 613.3,617.0 Z M 531.2,731.0 L 583.2,677.0 L 516.0,659.4 L 511.7,655.0 L 510.9,651.0 L 512.6,647.0 L 519.0,642.9 L 525.0,642.8 L 591.0,659.7 L 593.3,657.0 L 596.4,646.0 L 596.5,634.0 L 594.5,627.0 L 592.0,624.6 L 548.0,612.6 L 526.0,608.4 L 522.9,606.0 L 522.5,600.0 L 524.5,596.0 L 527.0,592.8 L 533.0,590.8 L 591.0,606.1 L 591.8,605.0 L 581.3,556.0 L 575.0,536.0 L 563.3,515.0 L 501.0,416.7 L 500.1,554.0 L 493.4,562.0 L 403.0,639.0 L 402.3,675.0 L 413.0,681.4 L 475.0,709.3 L 528.0,731.2 L 531.2,731.0 Z M 260.2,731.0 L 316.0,708.0 L 371.0,681.5 L 384.7,673.0 L 384.0,638.4 L 300.7,568.0 L 287.8,554.0 L 287.0,417.4 L 211.8,536.0 L 195.5,601.0 L 197.0,604.3 L 257.0,590.9 L 265.1,595.0 L 266.4,600.0 L 265.5,605.0 L 260.0,608.4 L 200.0,622.7 L 193.7,627.0 L 191.6,635.0 L 192.7,652.0 L 196.0,659.5 L 264.0,643.7 L 271.0,644.8 L 275.3,649.0 L 276.5,653.0 L 275.3,659.0 L 272.0,661.4 L 203.5,677.0 L 257.0,731.1 L 260.2,731.0 Z M 393.7,619.0 L 401.0,617.3 L 407.0,611.6 L 420.6,588.0 L 426.0,581.6 L 455.0,565.1 L 472.6,552.0 L 461.0,542.8 L 452.0,539.5 L 384.0,538.6 L 335.0,540.7 L 329.0,542.9 L 315.2,553.0 L 335.0,566.5 L 361.0,580.9 L 369.5,591.0 L 382.0,612.6 L 388.0,618.4 L 393.7,619.0 Z M 395.4,829.0 L 444.0,815.8 L 469.0,811.6 L 516.0,747.0 L 393.0,692.6 L 271.8,746.0 L 286.7,769.0 L 318.0,810.4 L 386.0,828.4 L 395.4,829.0 Z"/>
+      </svg>
+    </div>
   </div>
 
   <!-- =====================================================================
-       TOP-RIGHT TELEMETRY WIDGET (10% Neo-Brutalist OS UI)
+       WIDGET TÉLÉMÉTRIE HAUT-DROITE (Style Néo-Brutaliste Épuré)
        ===================================================================== -->
-  <aside id="telemetryWidget" class="fixed top-4 right-4 z-30 w-[calc(100vw-32px)] sm:w-auto sm:min-w-[325px] rounded-xl border-[1.5px] border-white/20 bg-[#0F0D18]/90 backdrop-blur-md p-3.5 shadow-[4px_4px_0px_0px_rgba(255,46,136,0.88)]">
+  <aside id="telemetryWidget" class="relative mx-4 mt-4 sm:fixed sm:top-4 sm:right-4 sm:m-0 z-30 sm:min-w-[335px] rounded-xl border-[1.5px] border-white/20 bg-[#0F0D18]/90 backdrop-blur-md p-3.5 shadow-[4px_4px_0px_0px_rgba(255,46,136,0.88)]">
     <div class="flex items-center justify-between gap-3 border-b border-white/10 pb-2.5 mb-2.5">
       <div class="flex items-center gap-2">
-        <span class="w-2 h-2 rounded-full bg-magenta status-pulse"></span>
+        <span class="w-2 h-2 rounded-full bg-emerald-400 status-pulse"></span>
         <span class="font-mono text-[11px] font-semibold tracking-wider text-white/95">SNOW LEOPARD AUDIO // PARIS</span>
       </div>
       <span class="font-mono text-[10px] text-gold font-semibold px-1.5 py-0.5 rounded bg-gold/10 border border-gold/30">SLA OS</span>
@@ -221,7 +224,7 @@
 
     <div class="flex items-center justify-between gap-3">
       <div class="flex flex-col">
-        <span class="font-mono text-[9px] uppercase tracking-widest text-white/45">DISPONIBILITÉ</span>
+        <span class="font-mono text-[9px] uppercase tracking-widest text-white/45">STATUT</span>
         <span class="font-mono text-[11px] font-semibold text-cyan tracking-wide">DISPO STAGE &amp; PRESTAS</span>
       </div>
       <button
@@ -229,20 +232,20 @@
         onclick="openWindow('contact')"
         class="sla-btn-shadow rounded-lg bg-magenta text-white font-mono text-[11px] font-bold px-3.5 py-2 tracking-wider uppercase cursor-pointer"
       >
-        ME CONTACTER
+        CONTACT
       </button>
     </div>
 
-    <!-- Spider-Verse FX Switch Row -->
+    <!-- Interrupteur CHROMA FX -->
     <div class="mt-2.5 pt-2 border-t border-white/10 flex items-center justify-between">
-      <span class="font-mono text-[10px] tracking-wider text-white/55">MULTIVERSE FX</span>
+      <span class="font-mono text-[10px] tracking-wider text-white/55">CHROMA FX</span>
       <button
         type="button"
         id="fxToggleBtn"
         role="switch"
         aria-checked="true"
-        onclick="toggleSpiderVerseFX()"
-        class="inline-flex items-center gap-1.5 font-mono text-[10px] font-bold px-2 py-0.5 rounded border border-cyan/50 bg-cyan/15 text-cyan cursor-pointer transition-colors"
+        onclick="toggleChromaFX()"
+        class="inline-flex items-center gap-1.5 font-mono text-[10px] font-bold px-2.5 py-1 rounded border border-cyan/50 bg-cyan/15 text-cyan cursor-pointer transition-colors"
       >
         <span id="fxToggleDot" class="w-1.5 h-1.5 rounded-full bg-cyan"></span>
         <span id="fxToggleLabel">ON</span>
@@ -251,30 +254,30 @@
   </aside>
 
   <!-- =====================================================================
-       DESKTOP FILE ICONS (Left Column on Desktop, Tactile Grid on Mobile)
+       ICÔNES DU BUREAU (Colonne gauche sur Desktop, grille tactile sur Mobile)
        ===================================================================== -->
-  <main class="relative z-10 flex-1 w-full pt-44 sm:pt-8 px-4 sm:px-7 pb-24 overflow-y-auto md:overflow-hidden">
-    <nav aria-label="Fichiers du bureau SLA OS" class="grid grid-cols-2 sm:grid-cols-3 md:flex md:flex-col gap-3 sm:gap-4 md:w-48">
+  <main class="relative z-10 flex-1 w-full pt-5 sm:pt-7 px-4 sm:px-7 pb-24 overflow-y-auto md:overflow-hidden">
+    <nav aria-label="Fichiers du bureau SLA OS" class="grid grid-cols-2 sm:grid-cols-3 md:flex md:flex-col gap-2.5 sm:gap-3 md:w-52">
       <div id="desktopIconsContainer" class="contents"></div>
     </nav>
   </main>
 
   <!-- =====================================================================
-       MOBILE MODAL BACKDROP (Tap outside window to close on mobile)
+       FOND SOMBRE MODAL MOBILE (Cliquer à l'extérieur ferme la fenêtre)
        ===================================================================== -->
   <div id="mobileBackdrop" onclick="closeTopWindow()" class="fixed inset-0 bg-black/70 backdrop-blur-xs z-30 hidden md:hidden"></div>
 
   <!-- =====================================================================
-       FLOATING WINDOWS LAYER
+       COUCHE DES FENÊTRES FLOTTANTES
        ===================================================================== -->
   <div id="windowsLayer" class="fixed inset-0 pointer-events-none z-40"></div>
 
   <!-- =====================================================================
-       MINIMALIST BOTTOM TASKBAR / DOCK
+       BARRE DES TÂCHES / DOCK INFÉRIEUR
        ===================================================================== -->
   <footer class="fixed bottom-4 left-1/2 -translate-x-1/2 z-50 max-w-[96vw]">
     <div class="flex items-center gap-2.5 px-3.5 py-2 rounded-2xl border border-white/15 bg-[#100D1B]/90 backdrop-blur-xl shadow-2xl">
-      <!-- SLA OS Button: Minimizes all open windows, or restores them if all minimized -->
+      <!-- Bouton SLA OS : Réduit ou restaure toutes les fenêtres -->
       <button
         type="button"
         onclick="toggleAllWindows()"
@@ -285,12 +288,12 @@
         <span class="font-mono text-[11px] font-bold tracking-widest text-white/95">SLA OS</span>
       </button>
 
-      <!-- Open / Minimized Window Tabs -->
-      <div id="dockItems" class="flex items-center gap-1.5 overflow-x-auto max-w-[40vw] sm:max-w-[42vw]">
-        <span class="font-mono text-[10px] text-white/40 px-1.5 whitespace-nowrap">Touches 1–5 ou clic</span>
+      <!-- Onglets des fenêtres ouvertes / réduites -->
+      <div id="dockItems" class="flex items-center gap-1.5 overflow-x-auto max-w-[38vw] sm:max-w-[44vw]">
+        <span class="font-mono text-[10px] text-white/40 px-1.5 whitespace-nowrap">Touches 1–6 ou clic</span>
       </div>
 
-      <!-- Keyboard Shortcut Hint + Live Paris 25 FPS Timecode Clock -->
+      <!-- Raccourci ESC + Timecode Paris 25 FPS en direct -->
       <div class="flex items-center gap-2.5 pl-2.5 border-l border-white/10 shrink-0">
         <span class="hidden md:inline-block font-mono text-[10px] text-white/50 bg-white/5 border border-white/10 px-2 py-0.5 rounded">
           [ESC] Fermer
@@ -306,7 +309,7 @@
   </footer>
 
   <!-- =====================================================================
-       TOAST NOTIFICATION (Non-blocking feedback)
+       NOTIFICATION TOAST (Retour visuel non bloquant)
        ===================================================================== -->
   <div id="toast" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-[100] pointer-events-none opacity-0 transition-all duration-200 translate-y-2">
     <div class="rounded-lg border-[1.5px] border-magenta bg-[#120E1F] text-white font-mono text-xs px-4 py-2.5 shadow-[4px_4px_0px_0px_#FF2E88]">
@@ -315,125 +318,191 @@
   </div>
 
   <!-- =====================================================================
-       PORTFOLIO CONFIGURATION & SLA OS ENGINE
+       CONFIGURATION PORTFOLIO & MOTEUR SLA OS
        ===================================================================== -->
   <script>
     /**
      * =========================================================================
-     * PORTFOLIO_DATA — TON PANNEAU DE CONTRÔLE (100 % MODIFIABLE FACILEMENT)
+     * PORTFOLIO_DATA — PANNEAU DE CONTRÔLE CENTRALISÉ (ÉDITION FACILE)
      * =========================================================================
-     * Tu n'as JAMAIS besoin de toucher au code plus bas pour mettre à jour
-     * ton site. Modifie simplement les textes et liens entre guillemets ci-dessous :
+     * Modifie uniquement les valeurs entre guillemets ci-dessous :
      *
-     * 1. LOGO : Laisse `logoUrl: ""` pour utiliser ton logo vectoriel intégré,
-     *    ou mets le chemin d'un fichier (ex: "./mon-logo.svg").
-     * 2. VIDÉOS : Colle tes liens d'intégration YouTube ou Vimeo dans `embedUrl`
-     *    (ex: "https://www.youtube.com/embed/CODE_VIDEO?rel=0").
-     * 3. PROJETS À VENIR : Ajoute, modifie ou supprime des blocs `{ ... }` dans
-     *    la liste `upcoming`.
-     * 4. MATÉRIEL & LOGICIELS : Modifie librement les listes dans `gear`.
-     * 5. COORDONNÉES : Mets à jour ton email, Instagram ou LinkedIn dans `contact`.
+     * 1. CV PDF (`cvUrl`) :
+     *    Dépose ton fichier PDF à la racine de ton dépôt GitHub (à côté de
+     *    index.html) en le nommant "CV_Nathan_Kazmierczak_SLA.pdf", ou change
+     *    le nom du fichier ci-dessous.
+     *
+     * 2. LIENS VIDÉO (`embedUrl`) :
+     *    Utilise le lien d'intégration YouTube ou Vimeo :
+     *    Exemple : "https://www.youtube.com/embed/TON_CODE_VIDEO?rel=0"
+     *    (Sur YouTube : Partager -> Intégrer -> copier l'URL dans src="...").
+     *
+     * 3. ARCHIVES & PROJETS À VENIR :
+     *    Pour garder le bureau épuré avec tes 3 meilleures pièces, déplace les
+     *    anciens projets dans `archives` et mets à jour `upcoming`.
      * =========================================================================
      */
     const PORTFOLIO_DATA = {
-      logoUrl: "", // Laisser vide "" pour afficher ton logo vectoriel officiel Snow Leopard Audio
+      // Nom du fichier PDF de ton CV placé dans le même dossier GitHub que index.html
+      cvUrl: "CV_Nathan_Kazmierczak_SLA.pdf",
+      cvFileName: "CV_Nathan_Kazmierczak_SLA.pdf",
 
       contact: {
         email: "snowleopard.audio@gmail.com",
-        instagram: "https://instagram.com/snowleopard.audio",
+        instagram: "https://www.instagram.com/snowleopard.audio",
         instagramHandle: "@snowleopard.audio",
         linkedin: "https://www.linkedin.com/in/kazmierczaknathan-snowleopard",
         linkedinHandle: "Nathan Kazmierczak",
-        statusPill: "DISPONIBLE — STAGE & PRESTATIONS FREELANCE (PARIS / MOBILE)",
+        statusPill: "DISPO STAGE & PRESTAS — PARIS / MOBILE",
         availability: "Disponible pour stages (prise de son terrain / post-production) et prestations freelance — Paris & déplacements."
       },
 
       projects: {
+        // ---------------------------------------------------------------------
+        // PROJET 01 : HOLLOW KNIGHT (100% Sound Redesign — Pas de mode Son Brut)
+        // ---------------------------------------------------------------------
         "hollow-knight": {
           id: "hollow-knight",
           filename: "01_HOLLOW_KNIGHT.ptx",
-          category: "Sound Design & Foley",
+          category: "Sound Redesign",
           iconType: "ptx",
-          windowTitle: "01_HOLLOW_KNIGHT.ptx — Pro Tools Session",
+          windowTitle: "01_HOLLOW_KNIGHT.ptx — Session Pro Tools",
           title: "Hollow Knight // City of Tears (Sound Redesign)",
-          subtitle: "Projet Anglais (ISTS) · Foley, Sound Design & Mixage intégral",
-          description: "Refonte sonore complète d'une séquence de gameplay dans la Cité des Larmes : création d'ambiances pluvieuses stratifiées, enregistrement de foley organique, design d'impacts et spatialisation.",
-          embedUrl: "",     // <-- COLLE TON LIEN EMBED YOUTUBE / VIMEO ICI
-          rawEmbedUrl: "",  // <-- OPTIONNEL : LIEN EMBED DE LA VERSION SANS SOUND DESIGN
-          telemetry: {
-            raw: "MODE BRUT // CAPTURE GAMEPLAY SANS SOUND DESIGN · AUCUNE SPATIALISATION · DYNAMIQUE NON TRAITÉE",
-            mix: "NORME EBU R128 (-23 LUFS) / MASTER WEB -14 LUFS // PRO TOOLS STUDIO"
-          },
-          synthPreset: "hollow-knight",
-          layers: {
-            raw: [
-              { label: "PISTE GAMEPLAY BRUTE", detail: "Séquence vidéo sans bruitage ni habillage d'environnement" },
-              { label: "ESPACE & RÉVERBÉRATION", detail: "Absence de profondeur caverneuse et de placement stéréo" },
-              { label: "IMPACTS & MOUVEMENTS", detail: "Zéro foley de pas, d'armure ou d'aiguillon" }
-            ],
-            mix: [
-              { label: "FOLEY & TEXTURES", detail: "Pas sur pierre humide, cliquetis métalliques et mouvements enregistrés" },
-              { label: "CITY OF TEARS BED", detail: "Pluie multi-couches, résonance architecturale & réverbération spatiale" },
-              { label: "CALIBRAGE EBU R128", detail: "Design d'attaques, gestion dynamique & conformité EBU R128 / -14 LUFS" }
-            ]
-          }
+          subtitle: "Projet d'étude ISTS (Non-officiel) · Foley, Sound Design & Mixage intégral",
+          description: "Refonte sonore complète d'une séquence de gameplay muette dans la Cité des Larmes : création intégrale du foley organique, ambiances pluvieuses stratifiées, design d'impacts et spatialisation.",
+          embedUrl: "", // <-- COLLE TON LIEN EMBED YOUTUBE / VIMEO ICI
+          telemetry: "RECONSTRUCTION SONORE 100 % ORIGINALE // FOLEY · AMBIANCES · SFX // MIX CONFORME EBU R128 (-23 LUFS) & -14 LUFS",
+          stems: [
+            {
+              id: "foley",
+              label: "FOLEY & PAS",
+              detail: "Pas sur pierre humide, frottements de cape et cliquetis métalliques enregistrés"
+            },
+            {
+              id: "rain",
+              label: "AMBIANCES PLUIE",
+              detail: "Nappes de pluie multi-plans, ruissellements et réverbération caverneuse"
+            },
+            {
+              id: "sfx",
+              label: "SFX & SORTILÈGES",
+              detail: "Coups d'aiguillon, impacts, dash et design synthétique des sorts"
+            },
+            {
+              id: "mix",
+              label: "MIX EBU R128",
+              detail: "Équilibre dynamique, placement stéréo et master EBU R128 / -14 LUFS"
+            }
+          ]
         },
 
+        // ---------------------------------------------------------------------
+        // PROJET 02 : OUTSIDER — PARIS STREET RACING (Avant/Après Terrain vs Mix)
+        // ---------------------------------------------------------------------
         "outsider-psr": {
           id: "outsider-psr",
           filename: "02_OUTSIDER_PSR.mov",
-          category: "Terrain & Mécanique",
+          category: "Terrain & Post-Prod",
           iconType: "mov",
           windowTitle: "02_OUTSIDER_PSR.mov — Documentaire Drift",
           title: "Outsider — Paris Street Racing (Documentaire Drift)",
-          subtitle: "Collaboration Jordan Lapelosa (PSR) · Prise de son interview & Post-prod",
-          description: "Captation sonore en environnement mécanique exigeant (interviews paddock, passages drift) et post-production complète : nettoyage chirurgical des voix et mise en valeur de la texture moteur.",
-          embedUrl: "",     // <-- COLLE TON LIEN EMBED YOUTUBE / VIMEO ICI
-          rawEmbedUrl: "",  // <-- OPTIONNEL : LIEN EMBED DES RUSHES BRUTS TERRAIN
+          subtitle: "Réal. Jordan Lapelosa (PSR) · Prise de son terrain & Post-prod sonore intégrale du film final",
+          description: "Captation sonore sur le terrain (interviews paddock) et reprise complète de la post-production sonore du film final : nettoyage chirurgical des voix sous iZotope RX 11, sound design mécanique/drift, montage son et mixage EBU R128.",
+          embedUrl: "",    // <-- COLLE TON LIEN EMBED YOUTUBE / VIMEO DU FILM FINAL ICI
+          rawEmbedUrl: "", // <-- OPTIONNEL : LIEN EMBED DES RUSHES BRUTS DE TOURNAGE
+          hasBeforeAfter: true,
           telemetry: {
-            raw: "SON BRUT TERRAIN // RUSHES 32-BIT FLOAT BRUTS DE CARTE · BRUIT AMBIANT PADDOCK NON FILTRÉ",
-            mix: "SENNHEISER MKE 600 // ZOOM H1 XLR 32-BIT FLOAT // PRO TOOLS // EBU R128 & -14 LUFS"
+            raw: "SON BRUT TOURNAGE // RUSHES 32-BIT FLOAT PADDOCK · BRUIT AMBIANT MÉCANIQUE NON TRAITÉ",
+            mix: "CAPTATION MKE 600 + ZOOM H1 XLR // NETTOYAGE RX 11 · DESIGN DRIFT · MIX EBU R128 / -14 LUFS"
           },
-          synthPreset: "outsider-psr",
           layers: {
             raw: [
-              { label: "CAPTATION PADDOCK", detail: "Prises brutes en milieu bruyant avec vent et activité mécanique" },
-              { label: "VOIX INTERVIEW", detail: "Dynamique non égalisée et bruit de fond présent sur la capsule" },
-              { label: "DYNAMIQUE MOTEUR", detail: "Transitions brutes entre séquences parlées et runs drift" }
+              { label: "CAPTATION PADDOCK", detail: "Prises de son brutes en environnement bruyant et venteux" },
+              { label: "VOIX INTERVIEW", detail: "Dynamique non égalisée avec bruit de fond présent sur la capsule" },
+              { label: "SÉQUENCES DRIFT", detail: "Transitions brutes entre passages parlés et action mécanique" }
             ],
             mix: [
-              { label: "NETTOYAGE iZOTOPE RX 11", detail: "Détourage propre des voix d'interview sans dénaturer le timbre" },
-              { label: "IMPACT MÉCANIQUE", detail: "Corps des moteurs, échappements et crissements de gomme sculptés" },
-              { label: "CONFORMITÉ BROADCAST", detail: "Équilibre narration / action calibré EBU R128 (-23 LUFS) & -14 LUFS" }
+              { label: "NETTOYAGE RX 11", detail: "Détourage précis des voix d'interview en conservant le naturel" },
+              { label: "DESIGN MÉCANIQUE", detail: "Sculpture des échappements, turbos, crissements et impacts" },
+              { label: "MIXAGE FILM FINAL", detail: "Narration et montée en tension calibrées EBU R128 & -14 LUFS" }
             ]
           }
+        },
+
+        // ---------------------------------------------------------------------
+        // PROJET 03 : FILM DE FIN DE 1ÈRE ANNÉE ISTS
+        // ---------------------------------------------------------------------
+        "film-a1": {
+          id: "film-a1",
+          filename: "03_FILM_A1.mov",
+          category: "Fiction Plateau",
+          iconType: "mov",
+          windowTitle: "03_FILM_A1.mov — Court-métrage Fin de 1ère Année",
+          title: "Court-Métrage de Fiction — Fin de 1ère Année ISTS",
+          subtitle: "Prise de son plateau, montage dialogues, bruitages/ambiances & mixage EBU R128",
+          description: "Prise de son directe sur le tournage (perche, gestion des raccords d'ambiance et timbre voix) suivie de la post-production complète : nettoyage et montage des dialogues, habillage bruitages/ambiances et mixage conforme EBU R128.",
+          embedUrl: "", // <-- COLLE TON LIEN EMBED YOUTUBE / VIMEO DE L'EXTRAIT ICI
+          telemetry: "PRISE DE SON PLATEAU (MKE 600) // MONTAGE DIALOGUES · BRUITAGES · AMBIANCES // MIX EBU R128 (-23 LUFS)",
+          layers: [
+            { label: "PRISE DE SON PLATEAU", detail: "Perche sur scène, placement hors-champ et captation de sons seuls" },
+            { label: "MONTAGE DIALOGUES", detail: "Nettoyage RX 11, raccords d'air et continuité des timbres" },
+            { label: "AMBIANCES & MIXAGE", detail: "Bruitages narratifs, spatialisation et master conforme EBU R128" }
+          ]
         }
       },
 
+      // -----------------------------------------------------------------------
+      // DOSSIER 04 : PRODUCTIONS À VENIR & ARCHIVES
+      // -----------------------------------------------------------------------
       upcoming: [
         {
           title: "Action Enfance (Concours Grand Rex)",
-          role: "Montage son, sound design narratif & mixage — Projection Grand Rex",
+          role: "Montage son, sound design narratif & mixage EBU R128",
           badge: "100 % POST-PRODUCTION",
           badgeColor: "magenta",
-          details: "Intervention exclusivement en post-production audio (aucune présence sur le tournage) : montage des dialogues, habillage sonore narratif et mixage final conforme EBU R128 pour diffusion en salle au Grand Rex."
+          details: "Intervention exclusivement en post-production audio (sans présence sur le tournage) : montage des dialogues, création sonore narrative et mixage salle conforme EBU R128."
         },
         {
-          title: "Captation musicale d'un groupe",
-          role: "Enregistrement live nomade & mixage multipiste",
-          badge: "ENREGISTREMENT HORS-STUDIO",
+          title: "Enregistrement musical d'un groupe",
+          role: "Captation live multipiste & mixage",
+          badge: "HORS-STUDIO",
           badgeColor: "gold",
-          details: "Enregistrement du groupe hors-studio (captation live en configuration nomade), gestion des placements micros et mixage multipiste complet en post-production."
+          details: "Enregistrement du groupe hors-studio en configuration mobile, choix et placement des micros en acoustique réelle, puis mixage multipiste."
         },
         {
-          title: "Film de fin de 2e année (ISTS / ESRA)",
+          title: "Film de fin de 2e année ISTS",
           role: "Prise de son plateau & post-production complète",
-          badge: "Tournage & Post-Prod",
+          badge: "TOURNAGE & POST-PROD",
           badgeColor: "cyan",
-          details: "Supervision intégrale de la chaîne audio : préparation tournage, perche en plateau, montage son, foley et mixage final jusqu'au master."
+          details: "Supervision sonore globale du projet de fin de 2e année : préparation tournage, perche plateau, montage son, foley et mixage final."
+        },
+        {
+          title: "Reportage Drift (Projet dédié)",
+          role: "Captation terrain embarquée & post-production immersive",
+          badge: "EN DÉVELOPPEMENT",
+          badgeColor: "magenta",
+          details: "Format documentaire immersif centré sur l'univers mécanique et le drift : prise de son moteur/habitacle, interviews terrain et sound design dynamique."
         }
       ],
 
+      archives: [
+        {
+          title: "Exercices de prise de son & studio (1ère année ISTS)",
+          year: "2025",
+          tag: "ARCHIVE ÉTUDE",
+          details: "Protocoles de prise de son voix, essais de couples stéréo, nettoyage spectral sous iZotope RX 11 et premières mises aux normes EBU R128."
+        },
+        {
+          title: "Captations terrain & essais sound design",
+          year: "2025",
+          tag: "ARCHIVE LABO",
+          details: "Banque personnelle de textures mécaniques, ambiances urbaines et foley enregistrés sur Zoom H1 XLR & Sennheiser MKE 600."
+        }
+      ],
+
+      // -----------------------------------------------------------------------
+      // FICHE 05 : CV, ÉQUIPEMENT TERRAIN, LOGICIELS & NORMES
+      // -----------------------------------------------------------------------
       gear: {
         terrain: {
           title: "CAPTATION TERRAIN & PRISE DE SON",
@@ -442,39 +511,39 @@
             "Suspension MZS 600 + bonnette anti-vent MZH 600",
             "Perche Røde Boompole",
             "Enregistreur 32-bit float Zoom H1 XLR",
-            "Casque monitoring Beyerdynamic DT 770 Pro"
+            "Casque monitoring Beyerdynamic DT 770 Pro",
+            "Microphone statique cardioïde Lewitt LCT 240 PRO"
           ]
         },
         postprod: {
           title: "POST-PRODUCTION & MONTAGE (LOGICIELS)",
           items: [
             "Pro Tools Studio",
-            "DaVinci Resolve",
-            "Reaper",
-            "FL Studio / Ableton Live",
             "iZotope RX 11",
-            "Melodyne"
+            "Reaper",
+            "Ableton Live",
+            "DaVinci Resolve"
           ]
         },
         standards: {
           title: "NORMES & STANDARDS DE DIFFUSION",
           items: [
-            "EBU R128 (-23 LUFS / -1.0 dBTP — norme broadcast TV / cinéma prioritaire)",
-            "-14 LUFS (streaming / YouTube / web)"
+            "EBU R128 (-23 LUFS / -1.0 dBTP — norme broadcast TV & cinéma)",
+            "-14 LUFS (streaming, YouTube & réseaux)"
           ]
         }
       }
     };
 
     // =========================================================================
-    // DESKTOP ITEMS DEFINITION (Shortcuts 1 to 5)
+    // DÉFINITION DES 6 ICÔNES DU BUREAU (Raccourcis clavier 1 à 6)
     // =========================================================================
     const DESKTOP_ITEMS = [
       {
         id: "hollow-knight",
         shortcut: "1",
         shortLabel: "01_HOLLOW_KNIGHT.ptx",
-        category: "Sound Design & Foley",
+        category: "Sound Redesign",
         iconType: "ptx",
         windowTitle: PORTFOLIO_DATA.projects["hollow-knight"].windowTitle
       },
@@ -482,118 +551,85 @@
         id: "outsider-psr",
         shortcut: "2",
         shortLabel: "02_OUTSIDER_PSR.mov",
-        category: "Terrain & Mécanique",
+        category: "Terrain & Post-Prod",
         iconType: "mov",
         windowTitle: PORTFOLIO_DATA.projects["outsider-psr"].windowTitle
       },
       {
-        id: "a-venir",
+        id: "film-a1",
         shortcut: "3",
-        shortLabel: "03_A_VENIR.dir",
-        category: "Feuille de route",
-        iconType: "dir",
-        windowTitle: "03_A_VENIR.dir — Productions & Projets 2026–2027"
+        shortLabel: "03_FILM_A1.mov",
+        category: "Fiction Plateau",
+        iconType: "mov",
+        windowTitle: PORTFOLIO_DATA.projects["film-a1"].windowTitle
       },
       {
-        id: "matos",
+        id: "archives-prods",
         shortcut: "4",
-        shortLabel: "MATOS_WORKFLOW.txt",
-        category: "Chaîne Technique",
+        shortLabel: "04_ARCHIVES_&_PRODS.dir",
+        category: "Prods & Archives",
+        iconType: "dir",
+        windowTitle: "04_ARCHIVES_&_PRODS.dir — Projets à venir & Archives"
+      },
+      {
+        id: "cv-matos",
+        shortcut: "5",
+        shortLabel: "05_CV_&_MATOS.txt",
+        category: "CV & Workflow",
         iconType: "txt",
-        windowTitle: "MATOS_WORKFLOW.txt — Équipement & Chaîne Technique"
+        windowTitle: "05_CV_&_MATOS.txt — Curriculum Vitae & Chaîne Technique"
       },
       {
         id: "contact",
-        shortcut: "5",
-        shortLabel: "CONTACT_SLA.exe",
+        shortcut: "6",
+        shortLabel: "06_CONTACT_SLA.exe",
         category: "Contact Direct",
         iconType: "exe",
-        windowTitle: "CONTACT_SLA.exe — Contact & Disponibilités"
+        windowTitle: "06_CONTACT_SLA.exe — Contact & Disponibilités"
       }
     ];
 
     // =========================================================================
-    // OS WINDOW & AUDIO STATE
+    // ÉTAT GLOBAL DE SLA OS & DU MOTEUR AUDIO
     // =========================================================================
     let zIndexCounter = 50;
-    const openWindows = new Map();       // id -> { el, minimized, title, zIndex }
-    const projectMixMode = new Map();    // id -> 'mix' | 'raw'
-    const meterAnimFrames = new Map();   // id -> rafId
-    let spiderVerseFXEnabled = true;
+    const openWindows = new Map();        // id -> { el, minimized, title, zIndex }
+    const projectMixMode = new Map();     // 'outsider-psr' -> 'mix' | 'raw'
+    const hollowActiveStem = new Map();   // 'hollow-knight' -> 'mix' | 'foley' | 'rain' | 'sfx'
+    const archiveActiveTab = new Map();   // 'archives-prods' -> 'upcoming' | 'archives'
+    const meterAnimFrames = new Map();    // id -> rafId
+    let chromaFXEnabled = true;
 
-    // Web Audio API Preview Engine (Zero external audio URLs)
+    // Moteur de prévisualisation Web Audio API (zéro URL audio externe)
     let audioCtx = null;
     let activeAudioPreview = null; // { projectId, stopFn, analyser }
 
     // =========================================================================
-    // RENDER CENTERPIECE SNOW LEOPARD AUDIO VECTOR SVG (No Subtitle!)
+    // BASCULE CHROMA FX
     // =========================================================================
-    function renderCenterpieceLogo() {
-      const container = document.getElementById('centerpieceLogo');
-
-      const exactVectorLogoHTML = `
-        <div class="logo-chromatic flex flex-col items-center justify-center opacity-20 sm:opacity-25 max-w-[260px] sm:max-w-[340px] w-full text-plaque">
-          <!-- Exact Polygonal Snow Leopard Head Vector SVG -->
-          <svg class="w-40 sm:w-52 h-auto mb-4" viewBox="0 0 788 848" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <path fill-rule="evenodd" fill="currentColor" d="M 0.0,96.8 L 3.6,71.0 L 9.7,47.0 L 24.8,9.0 L 29.0,3.8 L 36.0,0.6 L 44.0,0.8 L 62.0,6.6 L 103.0,23.6 L 219.0,97.5 L 297.0,63.9 L 344.0,62.5 L 488.0,63.7 L 503.0,68.8 L 568.0,97.4 L 662.0,36.5 L 697.0,17.6 L 743.0,0.7 L 754.0,1.5 L 761.5,9.0 L 769.1,24.0 L 781.4,63.0 L 786.4,89.0 L 786.4,110.0 L 783.3,132.0 L 777.1,152.0 L 747.7,214.0 L 733.6,259.0 L 749.4,390.0 L 749.3,406.0 L 737.3,515.0 L 723.0,531.8 L 653.6,599.0 L 615.3,639.0 L 605.7,678.0 L 588.0,698.0 L 531.8,752.0 L 483.0,823.1 L 470.0,828.2 L 407.0,844.4 L 393.0,846.1 L 316.0,827.3 L 303.0,821.3 L 254.5,752.0 L 241.6,741.0 L 183.8,682.0 L 180.8,676.0 L 171.4,639.0 L 125.3,591.0 L 50.5,518.0 L 37.7,401.0 L 54.3,263.0 L 37.4,210.0 L 9.7,152.0 L 0.0,108.9 Z M 720.1,237.0 L 731.6,205.0 L 757.5,152.0 L 766.5,122.0 L 767.4,92.0 L 765.3,77.0 L 754.3,37.0 L 747.0,22.8 L 684.8,94.0 L 638.3,155.0 L 720.1,237.0 Z M 70.6,234.0 L 148.4,155.0 L 101.4,94.0 L 42.0,23.6 L 33.6,36.0 L 21.6,74.0 L 18.6,95.0 L 19.7,118.0 L 25.6,141.0 L 34.6,165.0 L 55.4,203.0 L 66.0,232.6 L 70.6,234.0 Z M 163.7,140.0 L 192.0,116.3 L 200.1,107.0 L 116.0,51.7 L 67.0,25.6 L 158.0,136.4 L 162.0,140.5 L 163.7,140.0 Z M 626.1,141.0 L 675.6,78.0 L 720.0,25.9 L 683.0,44.6 L 587.7,108.0 L 598.0,119.2 L 626.1,141.0 Z M 384.7,262.0 L 384.8,83.0 L 305.0,82.7 L 235.0,111.1 L 235.0,112.9 L 258.0,137.3 L 383.0,262.1 L 384.7,262.0 Z M 404.3,262.0 L 548.0,116.5 L 552.8,110.0 L 482.0,82.9 L 403.0,82.6 L 402.8,261.0 L 404.3,262.0 Z M 251.0,275.0 L 294.5,200.0 L 217.0,121.5 L 182.0,148.6 L 86.0,245.2 L 79.4,254.0 L 197.0,268.7 L 229.0,274.4 L 251.0,275.0 Z M 546.0,275.0 L 709.3,254.0 L 699.1,242.0 L 601.0,144.6 L 583.7,130.0 L 569.0,121.2 L 491.9,201.0 L 534.7,273.0 L 537.0,275.4 L 546.0,275.0 Z M 306.6,360.0 L 377.6,286.0 L 362.5,268.0 L 309.0,214.4 L 304.7,219.0 L 265.7,288.0 L 277.4,304.0 L 292.2,329.0 L 300.6,352.0 L 303.6,358.0 L 306.6,360.0 Z M 482.3,360.0 L 487.5,350.0 L 494.6,328.0 L 522.4,287.0 L 485.4,226.0 L 475.0,215.3 L 407.7,284.0 L 464.4,344.0 L 480.4,360.0 L 482.3,360.0 Z M 85.8,403.0 L 131.4,319.0 L 140.4,285.0 L 140.0,279.6 L 83.0,273.6 L 73.0,272.8 L 71.5,274.0 L 56.5,386.0 L 84.0,403.4 L 85.8,403.0 Z M 704.9,402.0 L 729.0,388.2 L 730.4,386.0 L 716.4,273.0 L 647.0,280.4 L 651.6,304.0 L 661.9,333.0 L 702.6,402.0 L 704.9,402.0 Z M 284.2,389.0 L 281.4,367.0 L 277.0,353.6 L 260.0,361.4 L 246.0,364.0 L 230.0,361.2 L 210.0,353.5 L 195.8,339.0 L 187.6,323.0 L 186.8,315.0 L 191.2,288.0 L 170.0,284.6 L 160.1,285.0 L 153.6,311.0 L 153.9,319.0 L 170.7,344.0 L 187.7,359.0 L 203.0,369.4 L 218.0,376.4 L 274.0,388.3 L 284.2,389.0 Z M 505.6,390.0 L 555.0,380.4 L 576.0,374.5 L 587.0,369.5 L 607.0,354.3 L 623.5,335.0 L 633.4,318.0 L 633.3,308.0 L 626.0,284.5 L 596.4,288.0 L 600.4,308.0 L 599.3,323.0 L 592.0,338.9 L 577.0,354.4 L 558.0,361.4 L 542.0,363.8 L 524.0,360.3 L 510.0,353.0 L 503.6,381.0 L 503.3,389.0 L 505.6,390.0 Z M 249.6,345.0 L 263.0,339.3 L 271.5,332.0 L 263.0,314.4 L 247.0,296.0 L 235.0,292.6 L 211.0,290.4 L 206.2,312.0 L 207.7,321.0 L 212.6,330.0 L 217.5,336.0 L 222.0,338.2 L 242.0,345.3 L 249.6,345.0 Z M 546.9,345.0 L 566.0,340.3 L 575.0,331.6 L 580.1,324.0 L 581.4,320.0 L 580.4,309.0 L 575.0,290.5 L 552.0,292.7 L 541.0,295.6 L 528.0,309.1 L 521.9,318.0 L 516.0,332.4 L 525.0,339.4 L 535.0,344.4 L 546.9,345.0 Z M 307.5,535.0 L 333.0,522.6 L 379.0,520.5 L 455.0,521.5 L 481.0,534.4 L 482.7,534.0 L 482.2,387.0 L 479.0,382.0 L 459.5,364.0 L 394.0,296.6 L 304.8,386.0 L 305.5,534.0 L 307.5,535.0 Z M 586.4,517.0 L 689.0,416.0 L 672.2,383.0 L 645.0,339.6 L 616.0,370.4 L 598.0,384.3 L 568.0,396.3 L 516.1,406.0 L 526.6,425.0 L 546.2,453.0 L 583.8,515.0 L 586.4,517.0 Z M 201.5,517.0 L 272.0,407.0 L 216.0,395.4 L 198.0,388.4 L 173.0,370.4 L 145.0,341.6 L 142.0,340.5 L 108.7,398.0 L 99.8,417.0 L 201.5,517.0 Z M 175.9,618.0 L 181.8,581.0 L 191.3,546.0 L 192.4,537.0 L 191.4,532.0 L 81.0,423.6 L 58.0,408.6 L 67.6,502.0 L 70.5,513.0 L 175.9,618.0 Z M 613.3,617.0 L 660.6,567.0 L 717.4,511.0 L 720.4,501.0 L 730.0,408.8 L 720.0,412.6 L 706.3,423.0 L 623.0,505.1 L 596.7,534.0 L 595.6,539.0 L 606.2,579.0 L 611.7,617.0 L 613.3,617.0 Z M 531.2,731.0 L 583.2,677.0 L 516.0,659.4 L 511.7,655.0 L 510.9,651.0 L 512.6,647.0 L 519.0,642.9 L 525.0,642.8 L 591.0,659.7 L 593.3,657.0 L 596.4,646.0 L 596.5,634.0 L 594.5,627.0 L 592.0,624.6 L 548.0,612.6 L 526.0,608.4 L 522.9,606.0 L 522.5,600.0 L 524.5,596.0 L 527.0,592.8 L 533.0,590.8 L 591.0,606.1 L 591.8,605.0 L 581.3,556.0 L 575.0,536.0 L 563.3,515.0 L 501.0,416.7 L 500.1,554.0 L 493.4,562.0 L 403.0,639.0 L 402.3,675.0 L 413.0,681.4 L 475.0,709.3 L 528.0,731.2 L 531.2,731.0 Z M 260.2,731.0 L 316.0,708.0 L 371.0,681.5 L 384.7,673.0 L 384.0,638.4 L 300.7,568.0 L 287.8,554.0 L 287.0,417.4 L 211.8,536.0 L 195.5,601.0 L 197.0,604.3 L 257.0,590.9 L 265.1,595.0 L 266.4,600.0 L 265.5,605.0 L 260.0,608.4 L 200.0,622.7 L 193.7,627.0 L 191.6,635.0 L 192.7,652.0 L 196.0,659.5 L 264.0,643.7 L 271.0,644.8 L 275.3,649.0 L 276.5,653.0 L 275.3,659.0 L 272.0,661.4 L 203.5,677.0 L 257.0,731.1 L 260.2,731.0 Z M 393.7,619.0 L 401.0,617.3 L 407.0,611.6 L 420.6,588.0 L 426.0,581.6 L 455.0,565.1 L 472.6,552.0 L 461.0,542.8 L 452.0,539.5 L 384.0,538.6 L 335.0,540.7 L 329.0,542.9 L 315.2,553.0 L 335.0,566.5 L 361.0,580.9 L 369.5,591.0 L 382.0,612.6 L 388.0,618.4 L 393.7,619.0 Z M 395.4,829.0 L 444.0,815.8 L 469.0,811.6 L 516.0,747.0 L 393.0,692.6 L 271.8,746.0 L 286.7,769.0 L 318.0,810.4 L 386.0,828.4 L 395.4,829.0 Z"/>
-          </svg>
-
-          <!-- Matching Slab-Serif Wordmark Block (No Subtitle Underneath!) -->
-          <div class="w-full border-t-[2px] border-current pt-2 pb-1.5 text-center">
-            <h1 class="font-slab font-semibold text-xl sm:text-3xl tracking-[0.16em] uppercase leading-none whitespace-nowrap">
-              SNOW LEOPARD
-            </h1>
-          </div>
-          <div class="w-full border-t-[2px] border-current pt-1.5 text-center">
-            <span class="font-slab font-medium text-xs sm:text-base tracking-[0.42em] uppercase block pl-[0.42em]">
-              AUDIO
-            </span>
-          </div>
-        </div>
-      `;
-
-      if (PORTFOLIO_DATA.logoUrl && PORTFOLIO_DATA.logoUrl.trim() !== "") {
-        container.innerHTML = `
-          <div class="logo-chromatic flex items-center justify-center max-w-[260px] sm:max-w-[340px] opacity-25">
-            <img
-              src="${PORTFOLIO_DATA.logoUrl}"
-              alt="Snow Leopard Audio"
-              class="w-full h-auto object-contain"
-              onerror="this.parentElement.outerHTML = \`${exactVectorLogoHTML.replace(/`/g, '\\`')}\`"
-            />
-          </div>
-        `;
-      } else {
-        container.innerHTML = exactVectorLogoHTML;
-      }
-    }
-
-    // =========================================================================
-    // TOGGLE SPIDER-VERSE FX (RGB Split & Halftone Hover)
-    // =========================================================================
-    function toggleSpiderVerseFX() {
-      spiderVerseFXEnabled = !spiderVerseFXEnabled;
-      document.body.classList.toggle('fx-enabled', spiderVerseFXEnabled);
+    function toggleChromaFX() {
+      chromaFXEnabled = !chromaFXEnabled;
+      document.body.classList.toggle('fx-enabled', chromaFXEnabled);
 
       const btn = document.getElementById('fxToggleBtn');
       const dot = document.getElementById('fxToggleDot');
       const label = document.getElementById('fxToggleLabel');
 
-      btn.setAttribute('aria-checked', String(spiderVerseFXEnabled));
+      btn.setAttribute('aria-checked', String(chromaFXEnabled));
 
-      if (spiderVerseFXEnabled) {
-        btn.className = 'inline-flex items-center gap-1.5 font-mono text-[10px] font-bold px-2 py-0.5 rounded border border-cyan/50 bg-cyan/15 text-cyan cursor-pointer transition-colors';
+      if (chromaFXEnabled) {
+        btn.className = 'inline-flex items-center gap-1.5 font-mono text-[10px] font-bold px-2.5 py-1 rounded border border-cyan/50 bg-cyan/15 text-cyan cursor-pointer transition-colors';
         dot.className = 'w-1.5 h-1.5 rounded-full bg-cyan';
         label.textContent = 'ON';
       } else {
-        btn.className = 'inline-flex items-center gap-1.5 font-mono text-[10px] font-bold px-2 py-0.5 rounded border border-white/20 bg-white/5 text-white/50 cursor-pointer transition-colors';
+        btn.className = 'inline-flex items-center gap-1.5 font-mono text-[10px] font-bold px-2.5 py-1 rounded border border-white/20 bg-white/5 text-white/50 cursor-pointer transition-colors';
         dot.className = 'w-1.5 h-1.5 rounded-full bg-white/40';
         label.textContent = 'OFF';
       }
     }
 
     // =========================================================================
-    // FILE ICON SVG GENERATOR
+    // ICÔNES VECTORIELLES DES FICHIERS DU BUREAU
     // =========================================================================
     function getFileIconSVG(type) {
       switch (type) {
@@ -632,7 +668,7 @@
     }
 
     // =========================================================================
-    // RENDER DESKTOP ICONS
+    // AFFICHAGE DES ICÔNES DU BUREAU
     // =========================================================================
     function renderDesktopIcons() {
       const container = document.getElementById('desktopIconsContainer');
@@ -661,15 +697,110 @@
     }
 
     // =========================================================================
-    // BUILD WINDOW INNER CONTENT
+    // CONSTRUCTION DU CONTENU DE CHAQUE FENÊTRE
     // =========================================================================
     function buildWindowContent(id) {
-      // 1. PROJECT WINDOWS (01_HOLLOW_KNIGHT.ptx & 02_OUTSIDER_PSR.mov)
-      if (id === 'hollow-knight' || id === 'outsider-psr') {
-        const proj = PORTFOLIO_DATA.projects[id];
+      // -----------------------------------------------------------------------
+      // 1. HOLLOW KNIGHT (01_HOLLOW_KNIGHT.ptx — Sans bouton Son Brut)
+      // -----------------------------------------------------------------------
+      if (id === 'hollow-knight') {
+        const proj = PORTFOLIO_DATA.projects['hollow-knight'];
+        const activeStem = hollowActiveStem.get(id) || 'mix';
+
+        const mediaBlock = proj.embedUrl
+          ? `<iframe id="iframe-${id}" class="w-full h-full rounded-lg" src="${proj.embedUrl}" title="${proj.title}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
+          : `
+            <div class="relative w-full h-full flex flex-col items-center justify-center bg-[#07060C] rounded-lg border border-white/10 overflow-hidden p-4 text-center">
+              <canvas id="meter-${id}" class="absolute inset-0 w-full h-full opacity-95"></canvas>
+              <div class="relative z-10 flex flex-col items-center max-w-md">
+                <div class="font-mono text-[10px] tracking-widest uppercase px-2.5 py-0.5 rounded bg-black/65 border border-white/15 text-cyan mb-2.5">
+                  <span id="stem-readout-${id}">BUS ACTIF : ${activeStem.toUpperCase()} // EBU R128</span>
+                </div>
+                <button
+                  type="button"
+                  id="audio-btn-${id}"
+                  onclick="toggleAudioPreview('${id}')"
+                  class="sla-btn-shadow rounded-full bg-magenta text-white font-mono text-[11px] font-bold px-4 py-2.5 flex items-center gap-2 tracking-wider uppercase cursor-pointer mb-2"
+                >
+                  <span id="audio-icon-${id}">▶</span>
+                  <span id="audio-label-${id}">ÉCOUTER APERÇU REDESIGN</span>
+                </button>
+                <span class="font-mono text-[10px] text-white/55 bg-black/55 px-2.5 py-0.5 rounded">
+                  Clique sur un stem ci-dessous pour l'auditionner · Lien vidéo via <code class="text-gold">embedUrl</code>
+                </span>
+              </div>
+            </div>
+          `;
+
+        return `
+          <div class="space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-2">
+              <div>
+                <h2 class="font-display text-lg sm:text-xl font-bold text-white rgb-hover inline-block">${proj.title}</h2>
+                <p class="text-xs sm:text-sm text-white/60 mt-0.5">${proj.subtitle}</p>
+              </div>
+              <span class="self-start font-mono text-[10px] font-bold tracking-wider px-2.5 py-1 rounded-md border border-magenta/50 bg-magenta/15 text-magenta shrink-0">
+                100 % REDESIGN
+              </span>
+            </div>
+
+            <!-- Lecteur 16:9 -->
+            <div class="w-full aspect-video rounded-xl overflow-hidden">
+              ${mediaBlock}
+            </div>
+
+            <!-- Cartel Musée Blanc Cassé (#FAF6F0 + Ombre Magenta) -->
+            <div class="rounded-lg bg-plaque text-[#110E1A] px-3.5 py-2.5 sla-plaque-shadow border border-[#110E1A]/15">
+              <p class="font-mono text-[10px] sm:text-[11px] font-bold tracking-wider leading-relaxed">
+                ${proj.telemetry}
+              </p>
+            </div>
+
+            <p class="text-sm text-white/80 leading-relaxed">
+              ${proj.description}
+            </p>
+
+            <!-- Décomposition interactive par stems (FOLEY / PLUIE / SFX / MIX EBU R128) -->
+            <div class="rounded-xl border border-white/10 bg-white/[0.02] p-3.5 halftone-hover">
+              <div class="flex items-center justify-between mb-2.5">
+                <span class="font-mono text-[10px] uppercase tracking-widest text-white/50">
+                  ARCHITECTURE DES STEMS // PRO TOOLS
+                </span>
+                <span class="font-mono text-[10px] text-cyan">4 BUS AUDIO</span>
+              </div>
+              <div id="stems-grid-${id}" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                ${proj.stems.map(s => {
+                  const isSelected = activeStem === s.id;
+                  return `
+                    <button
+                      type="button"
+                      onclick="selectHollowStem('${s.id}')"
+                      data-stem="${s.id}"
+                      class="text-left rounded-lg border p-3 transition-all cursor-pointer ${isSelected ? 'border-magenta bg-magenta/10' : 'border-white/10 bg-[#0B0912]/90 hover:border-cyan/50'}"
+                    >
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="font-mono text-[10px] font-bold ${isSelected ? 'text-magenta' : 'text-cyan'}">${s.label}</span>
+                        <span class="font-mono text-[9px] px-1.5 py-0.5 rounded ${isSelected ? 'bg-magenta text-white font-bold' : 'bg-white/5 text-white/40'}">
+                          ${isSelected ? 'SOLO / ACTIF' : 'AUDITIONNER'}
+                        </span>
+                      </div>
+                      <p class="text-[11px] text-white/75 mt-1.5 leading-snug">${s.detail}</p>
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      // -----------------------------------------------------------------------
+      // 2. OUTSIDER PSR (02_OUTSIDER_PSR.mov — Avec Avant/Après Terrain vs Mix)
+      // -----------------------------------------------------------------------
+      if (id === 'outsider-psr') {
+        const proj = PORTFOLIO_DATA.projects['outsider-psr'];
         const mode = projectMixMode.get(id) || 'mix';
         const activeEmbed = mode === 'mix' ? proj.embedUrl : (proj.rawEmbedUrl || proj.embedUrl);
-        const rawBtnLabel = id === 'outsider-psr' ? 'SON BRUT TERRAIN' : 'SON BRUT / SANS SD';
 
         const mediaBlock = activeEmbed
           ? `<iframe id="iframe-${id}" class="w-full h-full rounded-lg" src="${activeEmbed}" title="${proj.title}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
@@ -677,8 +808,8 @@
             <div class="relative w-full h-full flex flex-col items-center justify-center bg-[#07060C] rounded-lg border border-white/10 overflow-hidden p-4 text-center">
               <canvas id="meter-${id}" class="absolute inset-0 w-full h-full opacity-95"></canvas>
               <div class="relative z-10 flex flex-col items-center max-w-md">
-                <div class="font-mono text-[10px] tracking-widest uppercase px-2.5 py-0.5 rounded bg-black/60 border border-white/15 text-cyan mb-2.5">
-                  <span id="lufs-readout-${id}">${mode === 'mix' ? 'EBU R128 (-23 LUFS) // -14 LUFS' : '-28.4 LUFS // RAW'}</span>
+                <div class="font-mono text-[10px] tracking-widest uppercase px-2.5 py-0.5 rounded bg-black/65 border border-white/15 text-cyan mb-2.5">
+                  <span id="lufs-readout-${id}">${mode === 'mix' ? 'EBU R128 (-23 LUFS) // -14 LUFS' : '-28.4 LUFS // RUSH BRUT'}</span>
                 </div>
                 <button
                   type="button"
@@ -689,8 +820,8 @@
                   <span id="audio-icon-${id}">▶</span>
                   <span id="audio-label-${id}">ÉCOUTER DÉMO AUDIO (${mode === 'mix' ? 'MIX SLA' : 'SON BRUT'})</span>
                 </button>
-                <span class="font-mono text-[10px] text-white/50 bg-black/50 px-2 py-0.5 rounded">
-                  Aperçu Web Audio · Colle ton lien YouTube/Vimeo dans <code class="text-gold">embedUrl</code>
+                <span class="font-mono text-[10px] text-white/55 bg-black/55 px-2.5 py-0.5 rounded">
+                  Aperçu comparatif Web Audio · Colle ton lien vidéo dans <code class="text-gold">embedUrl</code>
                 </span>
               </div>
             </div>
@@ -698,14 +829,13 @@
 
         return `
           <div class="space-y-4">
-            <!-- Project Header + A/B Toggle -->
             <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
               <div>
                 <h2 class="font-display text-lg sm:text-xl font-bold text-white rgb-hover inline-block">${proj.title}</h2>
                 <p class="text-xs sm:text-sm text-white/60 mt-0.5">${proj.subtitle}</p>
               </div>
 
-              <!-- Interactive BRUT // MIX SLA Switch -->
+              <!-- Switch Avant / Après : SON BRUT TOURNAGE <-> MIX FINAL SLA -->
               <div class="inline-flex self-start rounded-lg border border-white/15 bg-[#09080F] p-0.5 shrink-0">
                 <button
                   type="button"
@@ -713,7 +843,7 @@
                   onclick="setProjectMixMode('${id}', 'raw')"
                   class="px-2.5 py-1.5 rounded-md font-mono text-[10px] tracking-wider transition-colors cursor-pointer ${mode === 'raw' ? 'bg-white/15 text-white font-bold' : 'text-white/55 hover:text-white'}"
                 >
-                  ${rawBtnLabel}
+                  SON BRUT TOURNAGE
                 </button>
                 <button
                   type="button"
@@ -726,27 +856,26 @@
               </div>
             </div>
 
-            <!-- 16:9 Theater Frame -->
-            <div id="media-container-${id}" class="w-full aspect-video rounded-xl overflow-hidden">
+            <!-- Lecteur 16:9 -->
+            <div class="w-full aspect-video rounded-xl overflow-hidden">
               ${mediaBlock}
             </div>
 
-            <!-- Off-White Museum Telemetry Plaque (#FAF6F0 + Hard Magenta Shadow) -->
-            <div class="rounded-lg bg-plaque text-[#110E1A] px-3.5 py-2.5 sla-plaque-shadow border border-[#110E1A]/15 transition-all">
+            <!-- Cartel Musée Blanc Cassé (#FAF6F0 + Ombre Magenta) -->
+            <div class="rounded-lg bg-plaque text-[#110E1A] px-3.5 py-2.5 sla-plaque-shadow border border-[#110E1A]/15">
               <p id="telemetry-text-${id}" class="font-mono text-[10px] sm:text-[11px] font-bold tracking-wider leading-relaxed">
                 ${mode === 'mix' ? proj.telemetry.mix : proj.telemetry.raw}
               </p>
             </div>
 
-            <!-- Description -->
             <p class="text-sm text-white/80 leading-relaxed">
               ${proj.description}
             </p>
 
-            <!-- Technical Breakdown Cards -->
+            <!-- Cartes techniques -->
             <div class="rounded-xl border border-white/10 bg-white/[0.02] p-3.5 halftone-hover">
               <span class="font-mono text-[10px] uppercase tracking-widest text-white/50 block mb-2.5">
-                ANALYSE DE PISTE // <span id="breakdown-mode-${id}" class="${mode === 'mix' ? 'text-magenta' : 'text-white/75'}">${mode === 'mix' ? 'MIX FINAL SLA' : 'SON BRUT'}</span>
+                ANALYSE DE PISTE // <span id="breakdown-mode-${id}" class="${mode === 'mix' ? 'text-magenta' : 'text-white/75'}">${mode === 'mix' ? 'MIX FINAL SLA' : 'SON BRUT TOURNAGE'}</span>
               </span>
               <div id="layers-${id}" class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
                 ${renderProjectLayersHTML(proj.layers[mode], mode)}
@@ -756,71 +885,198 @@
         `;
       }
 
-      // 2. UPCOMING ROADMAP WINDOW (03_A_VENIR.dir)
-      if (id === 'a-venir') {
+      // -----------------------------------------------------------------------
+      // 3. FILM DE FIN DE 1ÈRE ANNÉE ISTS (03_FILM_A1.mov)
+      // -----------------------------------------------------------------------
+      if (id === 'film-a1') {
+        const proj = PORTFOLIO_DATA.projects['film-a1'];
+
+        const mediaBlock = proj.embedUrl
+          ? `<iframe id="iframe-${id}" class="w-full h-full rounded-lg" src="${proj.embedUrl}" title="${proj.title}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
+          : `
+            <div class="relative w-full h-full flex flex-col items-center justify-center bg-[#07060C] rounded-lg border border-white/10 overflow-hidden p-4 text-center">
+              <canvas id="meter-${id}" class="absolute inset-0 w-full h-full opacity-95"></canvas>
+              <div class="relative z-10 flex flex-col items-center max-w-md">
+                <div class="font-mono text-[10px] tracking-widest uppercase px-2.5 py-0.5 rounded bg-black/65 border border-white/15 text-gold mb-2.5">
+                  EXTRAIT MONTAGE EN COURS // EBU R128 (-23 LUFS)
+                </div>
+                <button
+                  type="button"
+                  id="audio-btn-${id}"
+                  onclick="toggleAudioPreview('${id}')"
+                  class="sla-btn-shadow rounded-full bg-magenta text-white font-mono text-[11px] font-bold px-4 py-2.5 flex items-center gap-2 tracking-wider uppercase cursor-pointer mb-2"
+                >
+                  <span id="audio-icon-${id}">▶</span>
+                  <span id="audio-label-${id}">ÉCOUTER AMBIANCE FICTION</span>
+                </button>
+                <span class="font-mono text-[10px] text-white/55 bg-black/55 px-2.5 py-0.5 rounded">
+                  Emplacement prêt · Colle ton lien YouTube/Vimeo dans <code class="text-gold">embedUrl</code>
+                </span>
+              </div>
+            </div>
+          `;
+
+        return `
+          <div class="space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-2">
+              <div>
+                <h2 class="font-display text-lg sm:text-xl font-bold text-white rgb-hover inline-block">${proj.title}</h2>
+                <p class="text-xs sm:text-sm text-white/60 mt-0.5">${proj.subtitle}</p>
+              </div>
+              <span class="self-start font-mono text-[10px] font-bold tracking-wider px-2.5 py-1 rounded-md border border-cyan/50 bg-cyan/15 text-cyan shrink-0">
+                COURT-MÉTRAGE
+              </span>
+            </div>
+
+            <!-- Lecteur 16:9 -->
+            <div class="w-full aspect-video rounded-xl overflow-hidden">
+              ${mediaBlock}
+            </div>
+
+            <!-- Cartel Musée Blanc Cassé -->
+            <div class="rounded-lg bg-plaque text-[#110E1A] px-3.5 py-2.5 sla-plaque-shadow border border-[#110E1A]/15">
+              <p class="font-mono text-[10px] sm:text-[11px] font-bold tracking-wider leading-relaxed">
+                ${proj.telemetry}
+              </p>
+            </div>
+
+            <p class="text-sm text-white/80 leading-relaxed">
+              ${proj.description}
+            </p>
+
+            <!-- Étapes du travail sonore -->
+            <div class="rounded-xl border border-white/10 bg-white/[0.02] p-3.5 halftone-hover">
+              <span class="font-mono text-[10px] uppercase tracking-widest text-white/50 block mb-2.5">
+                CHAÎNE DE PRODUCTION // PLATEAU &amp; POST-PROD
+              </span>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                ${renderProjectLayersHTML(proj.layers, 'mix')}
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      // -----------------------------------------------------------------------
+      // 4. DOSSIER ARCHIVES & PRODS À VENIR (04_ARCHIVES_&_PRODS.dir)
+      // -----------------------------------------------------------------------
+      if (id === 'archives-prods') {
+        const activeTab = archiveActiveTab.get(id) || 'upcoming';
         const badgeStyles = {
           magenta: 'bg-magenta/20 text-magenta border-magenta/50',
           gold: 'bg-gold/15 text-gold border-gold/50',
           cyan: 'bg-cyan/15 text-cyan border-cyan/50'
         };
+
         return `
           <div class="space-y-4">
-            <div class="flex items-center justify-between border-b border-white/10 pb-3">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-white/10 pb-3">
               <div>
-                <h2 class="font-display text-xl font-bold text-white rgb-hover">Productions &amp; Projets à venir</h2>
-                <p class="font-mono text-[11px] text-white/50 mt-0.5">DOSSIER // PROCHAINES SORTIES SLA (CLIQUE POUR DÉTAILS)</p>
+                <h2 class="font-display text-xl font-bold text-white rgb-hover">Productions à venir &amp; Archives</h2>
+                <p class="font-mono text-[11px] text-white/50 mt-0.5">SÉLECTION ÉPURÉE // 3 PIÈCES PHARES SUR LE BUREAU</p>
               </div>
-              <span class="font-mono text-[10px] px-2.5 py-1 rounded-full border border-white/15 text-white/60">
-                ${PORTFOLIO_DATA.upcoming.length} PROJETS
-              </span>
+
+              <!-- Onglets internes : En production / À venir vs Archives -->
+              <div class="inline-flex self-start rounded-lg border border-white/15 bg-[#09080F] p-0.5 shrink-0">
+                <button
+                  type="button"
+                  onclick="switchArchiveTab('upcoming')"
+                  class="px-3 py-1.5 rounded-md font-mono text-[10px] tracking-wider transition-colors cursor-pointer ${activeTab === 'upcoming' ? 'bg-magenta text-white font-bold' : 'text-white/55 hover:text-white'}"
+                >
+                  EN PRODUCTION (${PORTFOLIO_DATA.upcoming.length})
+                </button>
+                <button
+                  type="button"
+                  onclick="switchArchiveTab('archives')"
+                  class="px-3 py-1.5 rounded-md font-mono text-[10px] tracking-wider transition-colors cursor-pointer ${activeTab === 'archives' ? 'bg-cyan text-[#09080F] font-bold' : 'text-white/55 hover:text-white'}"
+                >
+                  ARCHIVES (${PORTFOLIO_DATA.archives.length})
+                </button>
+              </div>
             </div>
 
-            <div class="space-y-3">
-              ${PORTFOLIO_DATA.upcoming.map((proj, idx) => `
-                <details class="group halftone-hover rounded-xl border border-white/12 bg-white/[0.025] hover:border-magenta/50 transition-colors p-4 cursor-pointer" ${idx === 0 ? 'open' : ''}>
-                  <summary class="list-none flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                    <div>
-                      <div class="flex items-center gap-2">
-                        <span class="font-mono text-[10px] text-white/40">0${idx + 1}</span>
-                        <h3 class="font-display font-semibold text-base text-white group-hover:text-cyan transition-colors">${proj.title}</h3>
+            ${activeTab === 'upcoming' ? `
+              <div class="space-y-3">
+                ${PORTFOLIO_DATA.upcoming.map((proj, idx) => `
+                  <details class="group halftone-hover rounded-xl border border-white/12 bg-white/[0.025] hover:border-magenta/50 transition-colors p-4 cursor-pointer" ${idx === 0 ? 'open' : ''}>
+                    <summary class="list-none flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                      <div>
+                        <div class="flex items-center gap-2">
+                          <span class="font-mono text-[10px] text-white/40">0${idx + 1}</span>
+                          <h3 class="font-display font-semibold text-base text-white group-hover:text-cyan transition-colors">${proj.title}</h3>
+                        </div>
+                        <p class="text-xs text-white/65 mt-1">${proj.role}</p>
                       </div>
-                      <p class="text-xs text-white/65 mt-1">${proj.role}</p>
-                    </div>
-                    <div class="flex items-center gap-2 self-start sm:self-center shrink-0">
-                      <span class="font-mono text-[10px] font-bold tracking-wider px-2.5 py-1 rounded-md border ${badgeStyles[proj.badgeColor]}">
-                        ${proj.badge}
+                      <div class="flex items-center gap-2 self-start sm:self-center shrink-0">
+                        <span class="font-mono text-[10px] font-bold tracking-wider px-2.5 py-1 rounded-md border ${badgeStyles[proj.badgeColor]}">
+                          ${proj.badge}
+                        </span>
+                        <span class="font-mono text-xs text-white/40 group-open:rotate-90 transition-transform">▸</span>
+                      </div>
+                    </summary>
+                    <p class="mt-3 pt-2.5 border-t border-white/10 text-xs text-white/75 leading-relaxed">
+                      ${proj.details}
+                    </p>
+                  </details>
+                `).join('')}
+              </div>
+            ` : `
+              <div class="space-y-3">
+                <p class="text-xs text-white/60 leading-relaxed">
+                  Cet espace regroupe les projets antérieurs et travaux d'étude afin de conserver uniquement les 3 réalisations majeures en accès direct sur le bureau.
+                </p>
+                ${PORTFOLIO_DATA.archives.map((arch, idx) => `
+                  <div class="halftone-hover rounded-xl border border-white/12 bg-white/[0.02] p-4">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                      <div class="flex items-center gap-2">
+                        <span class="font-mono text-[10px] text-gold">${arch.year}</span>
+                        <h3 class="font-display font-semibold text-sm sm:text-base text-white">${arch.title}</h3>
+                      </div>
+                      <span class="self-start font-mono text-[10px] font-bold tracking-wider px-2 py-0.5 rounded border border-white/20 text-white/70">
+                        ${arch.tag}
                       </span>
-                      <span class="font-mono text-xs text-white/40 group-open:rotate-90 transition-transform">▸</span>
                     </div>
-                  </summary>
-                  <p class="mt-3 pt-2.5 border-t border-white/10 text-xs text-white/75 leading-relaxed">
-                    ${proj.details}
-                  </p>
-                </details>
-              `).join('')}
-            </div>
+                    <p class="text-xs text-white/70 mt-2 leading-relaxed">${arch.details}</p>
+                  </div>
+                `).join('')}
+              </div>
+            `}
 
             <div class="rounded-lg bg-plaque text-[#110E1A] px-3.5 py-2.5 sla-plaque-shadow">
               <p class="font-mono text-[10px] font-bold tracking-wider">
-                STATUT // FEUILLE DE ROUTE MISE À JOUR AU FIL DES PROJETS ISTS &amp; SNOW LEOPARD AUDIO
+                CURATION SLA // SEULES LES MEILLEURES PIÈCES RESTENT EXPOSÉES SUR LE BUREAU PRINCIPAL
               </p>
             </div>
           </div>
         `;
       }
 
-      // 3. GEAR, SOFTWARE & BROADCAST STANDARDS WINDOW (MATOS_WORKFLOW.txt)
-      if (id === 'matos') {
+      // -----------------------------------------------------------------------
+      // 5. CV & WORKFLOW TECHNIQUE (05_CV_&_MATOS.txt)
+      // -----------------------------------------------------------------------
+      if (id === 'cv-matos') {
         const { terrain, postprod, standards } = PORTFOLIO_DATA.gear;
         return `
           <div class="space-y-4">
-            <div class="border-b border-white/10 pb-3">
-              <h2 class="font-display text-xl font-bold text-white rgb-hover">Équipement, Logiciels &amp; Normes</h2>
-              <p class="font-mono text-[11px] text-white/50 mt-0.5">AUTONOMIE TERRAIN, SUITE POST-PROD &amp; CONFORMITÉ BROADCAST</p>
+            <!-- Encart Téléchargement CV PDF -->
+            <div class="rounded-xl border-[1.5px] border-magenta/60 bg-gradient-to-r from-magenta/15 via-[#140E24] to-cyan/10 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <span class="font-mono text-[10px] uppercase tracking-widest text-gold block">CURRICULUM VITAE // NATHAN KAZMIERCZAK</span>
+                <h2 class="font-display text-lg font-bold text-white mt-0.5">Prise de son terrain, Sound Design &amp; Mixage</h2>
+                <p class="text-xs text-white/65 mt-0.5">Étudiant ISTS · Snow Leopard Audio (Paris / Mobile)</p>
+              </div>
+              <a
+                href="${PORTFOLIO_DATA.cvUrl}"
+                download="${PORTFOLIO_DATA.cvFileName}"
+                onclick="handleCVDownload()"
+                class="sla-btn-shadow rounded-lg bg-magenta text-white font-mono text-[11px] font-bold px-4 py-2.5 tracking-wider uppercase text-center shrink-0 cursor-pointer"
+              >
+                TÉLÉCHARGER MON CV (PDF)
+              </a>
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-              <!-- Bloc 1: Captation Terrain & Prise de Son -->
+              <!-- Bloc 01 : Captation Terrain & Prise de Son -->
               <div class="halftone-hover rounded-xl border border-white/12 bg-white/[0.02] p-4">
                 <h3 class="font-mono text-[11px] font-bold tracking-widest text-cyan mb-3">// 01. ${terrain.title}</h3>
                 <ul class="space-y-2 text-xs text-white/85">
@@ -833,7 +1089,7 @@
                 </ul>
               </div>
 
-              <!-- Bloc 2: Post-Production & Montage (Logiciels uniquement) -->
+              <!-- Bloc 02 : Post-Production & Montage (Logiciels uniquement) -->
               <div class="halftone-hover rounded-xl border border-white/12 bg-white/[0.02] p-4">
                 <h3 class="font-mono text-[11px] font-bold tracking-widest text-gold mb-3">// 02. ${postprod.title}</h3>
                 <ul class="space-y-2 text-xs text-white/85">
@@ -847,7 +1103,7 @@
               </div>
             </div>
 
-            <!-- Bloc 3: Normes & Standards de Diffusion -->
+            <!-- Bloc 03 : Normes & Standards de Diffusion -->
             <div class="halftone-hover rounded-xl border border-magenta/35 bg-magenta/[0.05] p-4">
               <h3 class="font-mono text-[11px] font-bold tracking-widest text-magenta mb-2.5">// 03. ${standards.title}</h3>
               <ul class="space-y-2 text-xs text-white/90">
@@ -869,21 +1125,23 @@
         `;
       }
 
-      // 4. CONTACT WINDOW (CONTACT_SLA.exe)
+      // -----------------------------------------------------------------------
+      // 6. CONTACT DIRECT (06_CONTACT_SLA.exe)
+      // -----------------------------------------------------------------------
       if (id === 'contact') {
         const c = PORTFOLIO_DATA.contact;
         return `
           <div class="space-y-4">
             <div class="flex flex-col gap-2">
               <div class="inline-flex self-start items-center gap-2 rounded-full border border-cyan/40 bg-cyan/10 px-3 py-1">
-                <span class="w-2 h-2 rounded-full bg-cyan status-pulse"></span>
+                <span class="w-2 h-2 rounded-full bg-emerald-400 status-pulse"></span>
                 <span class="font-mono text-[10px] font-bold tracking-wider text-cyan">${c.statusPill}</span>
               </div>
               <h2 class="font-display text-xl font-bold text-white rgb-hover mt-1">Contacter Snow Leopard Audio</h2>
               <p class="text-xs sm:text-sm text-white/70 leading-relaxed">${c.availability}</p>
             </div>
 
-            <!-- Direct Email + Instant COPIÉ ✓ Feedback Button -->
+            <!-- Email Direct + Bouton Copie 1-clic -->
             <div class="rounded-xl border border-white/15 bg-white/[0.03] p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div class="min-w-0">
                 <span class="font-mono text-[10px] uppercase tracking-widest text-white/45 block">EMAIL DIRECT</span>
@@ -899,7 +1157,7 @@
               </button>
             </div>
 
-            <!-- Social Networks: Instagram & LinkedIn -->
+            <!-- Réseaux : Instagram & LinkedIn -->
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <a href="${c.instagram}" target="_blank" rel="noopener noreferrer"
                  class="halftone-hover rounded-xl border border-white/15 bg-white/[0.02] hover:border-magenta transition-colors p-3.5 flex items-center justify-between group">
@@ -919,6 +1177,16 @@
                 <span class="font-mono text-base text-white/50 group-hover:text-cyan transition-colors">↗</span>
               </a>
             </div>
+
+            <!-- Lien direct téléchargement CV PDF -->
+            <a href="${PORTFOLIO_DATA.cvUrl}" download="${PORTFOLIO_DATA.cvFileName}" onclick="handleCVDownload()"
+               class="halftone-hover rounded-xl border border-magenta/40 bg-magenta/10 hover:bg-magenta/20 transition-colors p-3.5 flex items-center justify-between group">
+              <div>
+                <span class="font-mono text-[10px] uppercase tracking-widest text-gold block">DOCUMENT PDF</span>
+                <span class="font-mono text-xs sm:text-sm font-semibold text-white mt-0.5 block">Télécharger le CV — Nathan Kazmierczak</span>
+              </div>
+              <span class="font-mono text-xs font-bold text-magenta group-hover:translate-x-0.5 transition-transform">PDF ↓</span>
+            </a>
           </div>
         `;
       }
@@ -937,15 +1205,37 @@
     }
 
     // =========================================================================
-    // SWITCH PROJECT MODE: SON BRUT <-> MIX FINAL SLA
+    // INTERACTIONS INTERNES DES FENÊTRES (Stems Hollow Knight, Avant/Après PSR, Onglets Archives)
     // =========================================================================
+    function selectHollowStem(stemId) {
+      hollowActiveStem.set('hollow-knight', stemId);
+      const winBody = document.querySelector('#win-hollow-knight .sla-scroll');
+      if (winBody) {
+        winBody.innerHTML = buildWindowContent('hollow-knight');
+        if (!PORTFOLIO_DATA.projects['hollow-knight'].embedUrl) {
+          initProjectLevelMeter('hollow-knight');
+        }
+      }
+      if (activeAudioPreview && activeAudioPreview.projectId === 'hollow-knight') {
+        stopAudioPreview();
+        startAudioPreview('hollow-knight');
+      }
+    }
+
+    function switchArchiveTab(tab) {
+      archiveActiveTab.set('archives-prods', tab);
+      const winBody = document.querySelector('#win-archives-prods .sla-scroll');
+      if (winBody) {
+        winBody.innerHTML = buildWindowContent('archives-prods');
+      }
+    }
+
     function setProjectMixMode(id, mode) {
       const proj = PORTFOLIO_DATA.projects[id];
-      if (!proj) return;
+      if (!proj || !proj.hasBeforeAfter) return;
 
       projectMixMode.set(id, mode);
 
-      // Update Toggle Buttons
       const btnRaw = document.getElementById(`toggle-raw-${id}`);
       const btnMix = document.getElementById(`toggle-mix-${id}`);
       if (btnRaw && btnMix) {
@@ -953,30 +1243,27 @@
         btnMix.className = `px-2.5 py-1.5 rounded-md font-mono text-[10px] tracking-wider transition-colors cursor-pointer ${mode === 'mix' ? 'bg-magenta text-white font-bold' : 'text-white/55 hover:text-white'}`;
       }
 
-      // Update Live Telemetry Plaque
       const telemetryEl = document.getElementById(`telemetry-text-${id}`);
       if (telemetryEl) {
         telemetryEl.textContent = mode === 'mix' ? proj.telemetry.mix : proj.telemetry.raw;
       }
 
-      // Update LUFS Readout
       const lufsEl = document.getElementById(`lufs-readout-${id}`);
       if (lufsEl) {
-        lufsEl.textContent = mode === 'mix' ? 'EBU R128 (-23 LUFS) // -14 LUFS' : '-28.4 LUFS // RAW';
+        lufsEl.textContent = mode === 'mix' ? 'EBU R128 (-23 LUFS) // -14 LUFS' : '-28.4 LUFS // RUSH BRUT';
       }
 
-      // Update Breakdown Cards
       const modeLabelEl = document.getElementById(`breakdown-mode-${id}`);
       if (modeLabelEl) {
-        modeLabelEl.textContent = mode === 'mix' ? 'MIX FINAL SLA' : 'SON BRUT';
+        modeLabelEl.textContent = mode === 'mix' ? 'MIX FINAL SLA' : 'SON BRUT TOURNAGE';
         modeLabelEl.className = mode === 'mix' ? 'text-magenta' : 'text-white/75';
       }
+
       const layersEl = document.getElementById(`layers-${id}`);
       if (layersEl) {
         layersEl.innerHTML = renderProjectLayersHTML(proj.layers[mode], mode);
       }
 
-      // Update Video Iframe or Audio Demo Label
       const iframeEl = document.getElementById(`iframe-${id}`);
       if (iframeEl) {
         const nextUrl = mode === 'mix' ? proj.embedUrl : (proj.rawEmbedUrl || proj.embedUrl);
@@ -998,8 +1285,12 @@
       }
     }
 
+    function handleCVDownload() {
+      showToast(`Téléchargement : ${PORTFOLIO_DATA.cvFileName}`);
+    }
+
     // =========================================================================
-    // WEB AUDIO API DEMO SYNTHESIZER + REAL-TIME STEREO PEAK METER
+    // MOTEUR DE DÉMO WEB AUDIO API + VU-MÈTRE TEMPS RÉEL
     // =========================================================================
     function toggleAudioPreview(id) {
       if (activeAudioPreview && activeAudioPreview.projectId === id) {
@@ -1011,10 +1302,6 @@
     }
 
     function startAudioPreview(id) {
-      const proj = PORTFOLIO_DATA.projects[id];
-      if (!proj) return;
-      const mode = projectMixMode.get(id) || 'mix';
-
       try {
         if (!audioCtx) {
           const AudioContextClass = window.AudioContext || window.webkitAudioContext;
@@ -1027,7 +1314,7 @@
         const now = audioCtx.currentTime;
         const masterGain = audioCtx.createGain();
         masterGain.gain.setValueAtTime(0.001, now);
-        masterGain.gain.exponentialRampToValueAtTime(mode === 'mix' ? 0.22 : 0.11, now + 0.15);
+        masterGain.gain.exponentialRampToValueAtTime(0.2, now + 0.15);
 
         const analyser = audioCtx.createAnalyser();
         analyser.fftSize = 128;
@@ -1036,47 +1323,56 @@
 
         const nodes = [];
 
-        if (proj.synthPreset === 'hollow-knight') {
-          // City of Tears atmospheric rain + deep cavern sub vs thin dry hum
-          const bufferSize = audioCtx.sampleRate * 2;
-          const noiseBuffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
-          const data = noiseBuffer.getChannelData(0);
-          for (let i = 0; i < bufferSize; i++) {
-            data[i] = Math.random() * 2 - 1;
-          }
+        if (id === 'hollow-knight') {
+          const stem = hollowActiveStem.get(id) || 'mix';
 
-          const noise = audioCtx.createBufferSource();
-          noise.buffer = noiseBuffer;
-          noise.loop = true;
+          if (stem === 'rain' || stem === 'mix') {
+            const bufferSize = audioCtx.sampleRate * 2;
+            const noiseBuffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
+            const data = noiseBuffer.getChannelData(0);
+            for (let i = 0; i < bufferSize; i++) data[i] = Math.random() * 2 - 1;
 
-          const filter = audioCtx.createBiquadFilter();
-          if (mode === 'mix') {
+            const noise = audioCtx.createBufferSource();
+            noise.buffer = noiseBuffer;
+            noise.loop = true;
+
+            const filter = audioCtx.createBiquadFilter();
             filter.type = 'bandpass';
-            filter.frequency.setValueAtTime(920, now);
-            filter.Q.setValueAtTime(0.85, now);
-          } else {
-            filter.type = 'highpass';
-            filter.frequency.setValueAtTime(2400, now);
+            filter.frequency.setValueAtTime(950, now);
+            filter.Q.setValueAtTime(0.9, now);
+
+            noise.connect(filter);
+            filter.connect(masterGain);
+            noise.start();
+            nodes.push(noise);
           }
 
-          noise.connect(filter);
-          filter.connect(masterGain);
-          noise.start();
-          nodes.push(noise);
-
-          if (mode === 'mix') {
+          if (stem === 'sfx' || stem === 'mix') {
             const subOsc = audioCtx.createOscillator();
             const subGain = audioCtx.createGain();
             subOsc.type = 'sine';
             subOsc.frequency.setValueAtTime(55, now);
-            subGain.gain.setValueAtTime(0.55, now);
+            subGain.gain.setValueAtTime(0.5, now);
             subOsc.connect(subGain);
             subGain.connect(masterGain);
             subOsc.start();
             nodes.push(subOsc);
           }
-        } else {
-          // Outsider PSR: Rich drift exhaust growl in MIX mode vs raw paddock hum
+
+          if (stem === 'foley') {
+            const pulseOsc = audioCtx.createOscillator();
+            const pulseFilter = audioCtx.createBiquadFilter();
+            pulseOsc.type = 'triangle';
+            pulseOsc.frequency.setValueAtTime(190, now);
+            pulseFilter.type = 'bandpass';
+            pulseFilter.frequency.setValueAtTime(620, now);
+            pulseOsc.connect(pulseFilter);
+            pulseFilter.connect(masterGain);
+            pulseOsc.start();
+            nodes.push(pulseOsc);
+          }
+        } else if (id === 'outsider-psr') {
+          const mode = projectMixMode.get(id) || 'mix';
           const osc1 = audioCtx.createOscillator();
           const osc2 = audioCtx.createOscillator();
           const filter = audioCtx.createBiquadFilter();
@@ -1096,6 +1392,18 @@
           osc1.start();
           osc2.start();
           nodes.push(osc1, osc2);
+        } else {
+          // Court-métrage fin de 1ère année : nappe atmosphérique cinéma
+          const osc = audioCtx.createOscillator();
+          const filter = audioCtx.createBiquadFilter();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(110, now);
+          filter.type = 'lowpass';
+          filter.frequency.setValueAtTime(320, now);
+          osc.connect(filter);
+          filter.connect(masterGain);
+          osc.start();
+          nodes.push(osc);
         }
 
         activeAudioPreview = {
@@ -1115,23 +1423,38 @@
         const btnIcon = document.getElementById(`audio-icon-${id}`);
         const btnLabel = document.getElementById(`audio-label-${id}`);
         if (btnIcon) btnIcon.textContent = '■';
-        if (btnLabel) btnLabel.textContent = `STOP DÉMO (${mode === 'mix' ? 'MIX SLA' : 'SON BRUT'})`;
+        if (btnLabel) {
+          if (id === 'outsider-psr') {
+            const mode = projectMixMode.get(id) || 'mix';
+            btnLabel.textContent = `STOP DÉMO (${mode === 'mix' ? 'MIX SLA' : 'SON BRUT'})`;
+          } else {
+            btnLabel.textContent = 'STOP APERÇU AUDIO';
+          }
+        }
       } catch (err) {
-        showToast("Audio navigateur bloqué — clique à nouveau");
+        showToast("Lecture audio bloquée par le navigateur — clique à nouveau");
       }
     }
 
     function stopAudioPreview() {
       if (!activeAudioPreview) return;
       const prevId = activeAudioPreview.projectId;
-      const mode = projectMixMode.get(prevId) || 'mix';
       activeAudioPreview.stopFn();
       activeAudioPreview = null;
 
       const btnIcon = document.getElementById(`audio-icon-${prevId}`);
       const btnLabel = document.getElementById(`audio-label-${prevId}`);
       if (btnIcon) btnIcon.textContent = '▶';
-      if (btnLabel) btnLabel.textContent = `ÉCOUTER DÉMO AUDIO (${mode === 'mix' ? 'MIX SLA' : 'SON BRUT'})`;
+      if (btnLabel) {
+        if (prevId === 'outsider-psr') {
+          const mode = projectMixMode.get(prevId) || 'mix';
+          btnLabel.textContent = `ÉCOUTER DÉMO AUDIO (${mode === 'mix' ? 'MIX SLA' : 'SON BRUT'})`;
+        } else if (prevId === 'hollow-knight') {
+          btnLabel.textContent = 'ÉCOUTER APERÇU REDESIGN';
+        } else {
+          btnLabel.textContent = 'ÉCOUTER AMBIANCE FICTION';
+        }
+      }
     }
 
     function initProjectLevelMeter(id) {
@@ -1150,7 +1473,7 @@
 
         const w = canvas.width;
         const h = canvas.height;
-        const mode = projectMixMode.get(id) || 'mix';
+        const isRaw = (id === 'outsider-psr' && (projectMixMode.get(id) || 'mix') === 'raw');
         const isLive = activeAudioPreview && activeAudioPreview.projectId === id;
 
         let freqData = null;
@@ -1174,7 +1497,7 @@
             const bin = Math.min(freqData.length - 1, Math.floor(norm * (freqData.length * 0.7)));
             amp = (freqData[bin] / 255) * 0.78 * env + 0.05;
           } else {
-            amp = mode === 'raw'
+            amp = isRaw
               ? (0.04 + 0.04 * Math.abs(Math.sin(i * 0.5 + phase * 0.5))) * env
               : (0.12 + 0.28 * Math.abs(Math.sin(i * 0.4 + phase)) + 0.12 * Math.abs(Math.cos(i * 0.85 - phase * 1.2))) * env;
           }
@@ -1183,14 +1506,14 @@
           const x = startX + i * barW;
           const y = (h - barH) / 2;
 
-          ctx.fillStyle = mode === 'raw'
+          ctx.fillStyle = isRaw
             ? 'rgba(255, 255, 255, 0.22)'
             : (i % 3 === 0 ? 'rgba(92, 225, 230, 0.65)' : 'rgba(255, 46, 136, 0.72)');
 
           ctx.fillRect(x, y, Math.max(2, barW - 3), barH);
         }
 
-        phase += mode === 'raw' ? 0.025 : 0.06;
+        phase += isRaw ? 0.025 : 0.06;
         const rafId = requestAnimationFrame(draw);
         meterAnimFrames.set(id, rafId);
       }
@@ -1199,7 +1522,7 @@
     }
 
     // =========================================================================
-    // WINDOW MANAGEMENT: OPEN / FOCUS / MINIMIZE / CLOSE / ESCAPE & 1–5 KEYS
+    // GESTION DES FENÊTRES : OUVRIR / FOCUS / RÉDUIRE / FERMER / ÉCHAP & 1–6
     // =========================================================================
     function openWindow(id) {
       const item = DESKTOP_ITEMS.find(i => i.id === id);
@@ -1215,8 +1538,14 @@
         return;
       }
 
-      if (!projectMixMode.has(id)) {
+      if (id === 'outsider-psr' && !projectMixMode.has(id)) {
         projectMixMode.set(id, 'mix');
+      }
+      if (id === 'hollow-knight' && !hollowActiveStem.has(id)) {
+        hollowActiveStem.set(id, 'mix');
+      }
+      if (id === 'archives-prods' && !archiveActiveTab.has(id)) {
+        archiveActiveTab.set(id, 'upcoming');
       }
 
       const layer = document.getElementById('windowsLayer');
@@ -1227,38 +1556,38 @@
 
       const offset = (openWindows.size % 4) * 26;
       const isCompact = (id === 'contact');
-      const widthClass = isCompact ? 'md:w-[520px]' : 'md:w-[680px]';
-      const halfWidth = isCompact ? 260 : 340;
+      const widthClass = isCompact ? 'md:w-[520px]' : 'md:w-[690px]';
+      const halfWidth = isCompact ? 260 : 345;
       const newZ = ++zIndexCounter;
 
       winEl.className = `sla-window window-animate-in pointer-events-auto absolute ${widthClass} max-h-[82vh] flex flex-col rounded-xl border-[1.5px] border-white/25 bg-[#100D1A]/95 backdrop-blur-xl sla-window-shadow overflow-hidden`;
-      winEl.style.top = `${Math.max(76, 92 + offset)}px`;
+      winEl.style.top = `${Math.max(76, 88 + offset)}px`;
       winEl.style.left = `calc(50% - ${halfWidth}px + ${offset}px)`;
       winEl.style.zIndex = newZ;
 
       winEl.onmousedown = () => focusWindow(id);
 
       winEl.innerHTML = `
-        <!-- Window Title Bar with [ESC] Keycap Indicator -->
+        <!-- Barre de titre avec bouton réduire (-), fermer (×) et repère [ESC] -->
         <header class="win-drag-handle flex items-center justify-between px-4 py-2.5 bg-[#18122B] border-b border-white/15 cursor-grab active:cursor-grabbing select-none">
           <div class="flex items-center gap-2 min-w-0">
             <span class="w-2 h-2 rounded-full bg-magenta shrink-0"></span>
             <span class="font-mono text-[11px] font-semibold text-white/90 truncate">${item.windowTitle}</span>
           </div>
           <div class="flex items-center gap-2 shrink-0 ml-3">
-            <kbd class="hidden sm:inline-block font-mono text-[9px] text-white/55 bg-white/5 border border-white/15 px-1.5 py-0.5 rounded">[ESC] FERMER</kbd>
+            <kbd class="hidden sm:inline-block font-mono text-[9px] text-white/55 bg-white/5 border border-white/15 px-1.5 py-0.5 rounded">[ESC]</kbd>
             <button type="button" onclick="minimizeWindow('${id}')" aria-label="Réduire"
-              class="w-6 h-6 rounded-md border border-white/20 bg-white/5 hover:bg-gold hover:text-[#09080F] hover:border-gold text-white font-mono text-xs flex items-center justify-center transition-colors cursor-pointer">
+              class="w-7 h-7 sm:w-6 sm:h-6 rounded-md border border-white/20 bg-white/5 hover:bg-gold hover:text-[#09080F] hover:border-gold text-white font-mono text-xs flex items-center justify-center transition-colors cursor-pointer">
               –
             </button>
             <button type="button" onclick="closeWindow('${id}')" aria-label="Fermer"
-              class="w-6 h-6 rounded-md border border-white/20 bg-white/5 hover:bg-magenta hover:text-white hover:border-magenta text-white font-mono text-xs flex items-center justify-center transition-colors cursor-pointer">
+              class="w-7 h-7 sm:w-6 sm:h-6 rounded-md border border-white/20 bg-white/5 hover:bg-magenta hover:text-white hover:border-magenta text-white font-mono text-xs flex items-center justify-center transition-colors cursor-pointer">
               ×
             </button>
           </div>
         </header>
 
-        <!-- Window Body -->
+        <!-- Corps de la fenêtre -->
         <div class="sla-scroll p-4 sm:p-5 overflow-y-auto flex-1 select-text">
           ${buildWindowContent(id)}
         </div>
@@ -1271,7 +1600,7 @@
       updateMobileBackdrop();
       renderDock();
 
-      if ((id === 'hollow-knight' || id === 'outsider-psr') && !PORTFOLIO_DATA.projects[id].embedUrl) {
+      if (PORTFOLIO_DATA.projects[id] && !PORTFOLIO_DATA.projects[id].embedUrl) {
         initProjectLevelMeter(id);
       }
     }
@@ -1340,7 +1669,7 @@
       renderDock();
     }
 
-    // Closes the currently active (topmost z-index, visible) window
+    // Ferme immédiatement la fenêtre active au premier plan
     function closeTopWindow() {
       let topId = null;
       let highestZ = -1;
@@ -1370,7 +1699,7 @@
       }
     }
 
-    // Global Keyboard Shortcuts: Escape to close topmost window, 1–5 to open/focus apps
+    // Raccourcis clavier globaux : Échap ferme la fenêtre active, 1–6 ouvrent les icônes
     window.addEventListener('keydown', (e) => {
       const tag = document.activeElement ? document.activeElement.tagName : '';
       if (tag === 'INPUT' || tag === 'TEXTAREA') return;
@@ -1380,7 +1709,7 @@
         return;
       }
 
-      if (['1', '2', '3', '4', '5'].includes(e.key) && !e.metaKey && !e.ctrlKey && !e.altKey) {
+      if (['1', '2', '3', '4', '5', '6'].includes(e.key) && !e.metaKey && !e.ctrlKey && !e.altKey) {
         const idx = parseInt(e.key, 10) - 1;
         if (DESKTOP_ITEMS[idx]) {
           openWindow(DESKTOP_ITEMS[idx].id);
@@ -1389,7 +1718,7 @@
     });
 
     // =========================================================================
-    // DRAGGABLE WINDOWS (Desktop >= 768px)
+    // DÉPLACEMENT DES FENÊTRES À LA SOURIS (Desktop >= 768px)
     // =========================================================================
     function makeDraggable(winEl, handleEl) {
       let isDragging = false;
@@ -1424,12 +1753,12 @@
     }
 
     // =========================================================================
-    // BOTTOM TASKBAR / DOCK RENDERING
+    // BARRE DES TÂCHES / DOCK INFÉRIEUR
     // =========================================================================
     function renderDock() {
       const dock = document.getElementById('dockItems');
       if (openWindows.size === 0) {
-        dock.innerHTML = `<span class="font-mono text-[10px] text-white/40 px-1.5 whitespace-nowrap">Touches 1–5 ou clic</span>`;
+        dock.innerHTML = `<span class="font-mono text-[10px] text-white/40 px-1.5 whitespace-nowrap">Touches 1–6 ou clic</span>`;
         return;
       }
 
@@ -1468,7 +1797,7 @@
     }
 
     // =========================================================================
-    // ONE-CLICK EMAIL COPY WITH INSTANT "COPIÉ ✓" FEEDBACK
+    // COPIE DE L'EMAIL EN 1 CLIC (Compatibilité maximale iframe & navigateurs)
     // =========================================================================
     let copyResetTimer = null;
     function copyEmail(email, btnEl) {
@@ -1514,7 +1843,7 @@
     }
 
     // =========================================================================
-    // LIVE PARIS 25 FPS POST-PRODUCTION TIMECODE CLOCK (HH:MM:SS:FF)
+    // HORLOGE TIMECODE PARIS 25 FPS EN DIRECT (HH:MM:SS:FF)
     // =========================================================================
     function updateParisTimecode() {
       const el = document.getElementById('parisTimecode');
@@ -1540,13 +1869,12 @@
     }
 
     // =========================================================================
-    // INITIALIZE SLA OS
+    // INITIALISATION DE SLA OS
     // =========================================================================
     window.addEventListener('DOMContentLoaded', () => {
-      renderCenterpieceLogo();
       renderDesktopIcons();
       updateParisTimecode();
-      setInterval(updateParisTimecode, 40); // 25 FPS refresh rate (40ms)
+      setInterval(updateParisTimecode, 40);
     });
   </script>
 </body>
